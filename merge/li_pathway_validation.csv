@@ -1,0 +1,10 @@
+sugar,gene,name,in_model,obs,pred,n,obs_class,pred_class,match
+Galacturonic Acid,NCU01905,sodh-1,True,0.26045016075629907,1.0000000000002267,3,reduced,none,False
+Galacturonic Acid,NCU01906,gcy-2/gar-2,True,0.09967845659805004,0.0,3,severe,severe,True
+Galacturonic Acid,NCU09532,lga-1,True,0.0007359576701909008,0.0,6,severe,severe,True
+Galacturonic Acid,NCU09533,gar-1,True,0.05605106144790059,0.0,6,severe,severe,True
+Mannose,NCU02542,emp-1 (hxk),True,1.1387024608501122,1.0000000000003333,3,none,none,True
+Rhamnose,NCU02734,ccl-1,True,0.5622732768727603,0.9999999999999882,3,reduced,none,False
+Rhamnose,NCU03086,LKA cand.,True,1.123303167331865,0.9999999999999842,3,none,none,True
+Rhamnose,NCU03605,lrl-1,True,0.1875830975852978,0.0,6,severe,severe,True
+Rhamnose,NCU09034,lrd-1,True,0.19203138420275231,0.0,6,severe,severe,True

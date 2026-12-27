@@ -1,0 +1,10 @@
+2026-12-02 20:19:43,568 genes: 836
+2026-12-02 20:19:43,675 unique single-deletion blocked sets: 417
+2026-12-02 20:19:55,336 xylose-viable single deletions: 696 / 836
+2026-12-02 20:19:55,376 pairs: 241860 -> blocked sets ...
+2026-12-02 20:20:46,471 unique pair blocked sets: 43729 (5.5x dedupe) [1.1 min]
+2026-12-02 20:24:10,131 pair sets classified [4.5 min]
+2026-12-02 20:24:10,260 counts: {'size1_glc_grows': 296, 'size1_xyl_dead': 121, 'size2_glc_grows': 43662, 'size2_xyl_dead': 55, 'size2_all_sugars': 12}
+2026-12-02 20:24:10,261 WITNESSES: 0 unique sets, 0 gene sets
+2026-12-02 20:24:10,261 CERTIFICATE HOLDS: True
+2026-12-02 20:24:10,261 DONE 4.5 min

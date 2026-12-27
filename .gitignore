@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.bak*
+.venv/
+venv*/
+node_modules/
+external_data/
+li_table_s2_parsed.csv
+~$*

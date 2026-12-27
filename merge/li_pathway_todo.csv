@@ -1,0 +1,187 @@
+Pathways,reaction_step,enzyme,EC number,li_gene_id,current_id,in_merged_model
+Glycolysis, ,Hexokinase ,2.7.1.1,NCU02542,NCU02542,True
+Glycolysis, ,Glucokinase,2.7.1.2,NCU00575,NCU00575,True
+Glycolysis, ,Glucokinase,2.7.1.1,NCU06996,NCU06996,True
+Glycolysis, ,Glucokinase,2.7.1.1,NCU04728,NCU04728,True
+Glycolysis,D-glucoose 6P ---> β-D-fructose 6P,Glucose 6-phosphate isomerase,5.3.1.9,NCU07281,NCU07281,True
+Glycolysis,"β-D-fructose 6P ---> β-D-fructose 1,6-bisP",Phosphofructokinase,2.7.1.11,NCU00629,NCU00629,True
+Glycolysis,"β-D-fructose 1,6-bisP ---> β-D-fructose 6P","D-fructose 1,6-phosphatase",3.1.3.11,NCU04797,NCU04797,True
+Glycolysis,"β-D-fructose 1,6-bisP ---> Glycerone P + D-glyceraldehyde 3P",Fructose-bisphosphate aldolase,4.1.2.13,NCU07807,NCU07807,True
+Glycolysis,"β-D-fructose 1,6-bisP ---> Glycerone P + D-glyceraldehyde 3P",Fructose-bisphosphate aldolase,4.1.2.13,NCU04401,NCU04401,True
+Glycolysis,"β-D-fructose 1,6-bisP ---> Glycerone P + D-glyceraldehyde 3P",Fructose-bisphosphate aldolase,4.1.2.13,NCU09470,NCU09470,False
+Glycolysis,Glycerone P ---> D-glyceraldehyde 3P,Triphosphate isomerase,5.3.1.1,NCU07550,NCU07550,True
+Glycolysis,Glycerone P ---> D-glyceraldehyde 3P,Triphosphate isomerase,5.3.1.1,NCU10106,NCU10106,True
+Glycolysis,"D-glyceraldehyde 3P ---> D-glyceroyl-1,3-bisP",Glyceraldehyde 3-phosphate dehydrogenase,1.2.1.12,NCU01528,NCU01528,True
+Glycolysis,"D-glyceroyl 1,3P ---> D-glyceroyl 3P",Phosphoglycerate kinase,2.7.2.3,NCU07914,NCU07914,True
+Glycolysis,D-glyceroyl 3P <---> D-glyceroyl 2P,Phosphoglycerate mutase,5.4.2.12,NCU02252,NCU02252,True
+Glycolysis,D-glyceroyl 3P <---> D-glyceroyl 2P,Phosphoglycerate mutase,5.4.2.12,NCU11201,NCU11201,False
+Glycolysis,D-glyceroyl 3P <---> D-glyceroyl 2P,Phosphoglycerate mutase,5.4.2.12,NCU07258,NCU07258,False
+Glycolysis,D-glyceroyl 3P <---> D-glyceroyl 2P,Phosphoglycerate mutase,5.4.2.12,NCU05116,NCU05116,False
+Glycolysis,D-glyceroyl 3P <---> D-glyceroyl 2P,Phosphoglycerate mutase,5.4.2.12,NCU09489,NCU09489,False
+Glycolysis,D-glyceroyl 2P ---> phosphoenolpyruvate,Enolase,4.2.1.11,NCU10042,NCU10042,True
+Glycolysis,D-glyceroyl 2P ---> phosphoenolpyruvate,Enolase,4.2.1.11,NCU01870,NCU01870,True
+Glycolysis,phosphoenolpyruvate ---> pyruvate,Pyruvate kinase,2.7.1.40,NCU06075,NCU06075,True
+Pentose phosphate pathway,"D-glucopyranose 6-phosphate ---> 6-phospho D-glucono-1,5-lactone",Glucose 6-phosphate dehydrogenase,1.1.1.49,NCU09111,NCU09111,True
+Pentose phosphate pathway,"D-glucono-1,5-lactone 6P ---> D-gluconate 6P",6-phosphogluconolactonase,3.1.1.31,NCU00087,NCU00087,True
+Pentose phosphate pathway,"D-glucono-1,5-lactone 6P ---> D-gluconate 6P",6-phosphogluconolactonase,3.1.1.31,NCU04727,NCU04727,True
+Pentose phosphate pathway,D-gluconate 6P ---> D-ribulose 5P,6-phosphogluconate dehydrogenase,1.1.1.44,NCU03100,NCU03100,True
+Pentose phosphate pathway,D-gluconate 6P ---> D-ribulose 5P,6-phosphogluconate dehydrogenase,1.1.1.44,NCU00837,NCU00837,True
+Pentose phosphate pathway,D-gluconate 6P ---> D-ribulose 5P,6-phosphogluconate dehydrogenase,1.1.1.44,NCU10110,NCU10110,True
+Pentose phosphate pathway,D-gluconate 6P ---> D-ribulose 5P,6-phosphogluconate dehydrogenase,1.1.1.44,NCU07422,NCU07422,False
+Pentose phosphate pathway,D-gluconate 6P ---> D-ribulose 5P,6-phosphogluconate dehydrogenase,1.1.1.44,NCU11370,NCU11370,True
+Pentose phosphate pathway,D-gluconate 6P ---> D-ribulose 5P,6-phosphogluconate dehydrogenase,1.1.1.44,NCU06559,NCU06559,True
+Pentose phosphate pathway,D-ribulose 5P ---> D-xylulose 5P,Ribulose-phosphate 3-epimerase,5.1.3.1,NCU00519,NCU00519,True
+Pentose phosphate pathway,D-ribulose 5P ---> D-ribose 5P,Ribose 5-phosphate isomerase,5.3.1.6,NCU07608,NCU07608,True
+Pentose phosphate pathway,D-ribulose 5P ---> D-ribose 5P,Ribose 5-phosphate isomerase,5.3.1.6,NCU10107,NCU10107,False
+Pentose phosphate pathway,D-ribose 5P + D-xylulose 5P ---> D-sedoheptulose 7P + D-glyceraldehyde 3P,Transketolase,2.2.1.1,NCU01328,NCU01328,True
+Pentose phosphate pathway,D-ribose 5P + D-xylulose 5P ---> D-sedoheptulose 7P + D-glyceraldehyde 3P,Transketolase,2.2.1.1,NCU05151,NCU05151,True
+Pentose phosphate pathway,D-sedoheptulose 7P + D-glyceraldehyde 3P ---> β-D-fructose 6P + D-erythrose 4P,Transaldolase,2.2.1.2,NCU02136,NCU02136,True
+Pentose phosphate pathway,D-sedoheptulose 7P + D-glyceraldehyde 3P ---> β-D-fructose 6P + D-erythrose 4P,Transaldolase,2.2.1.2,NCU06142,NCU06142,True
+Pentose phosphate pathway,D-erythrose 4P + D-xylulose 5P ---> D-glyceraldehyde 3P +  β-D-fructose 6P,Transketolase,2.2.1.1,NCU01328,NCU01328,True
+Pentose phosphate pathway,D-erythrose 4P + D-xylulose 5P ---> D-glyceraldehyde 3P +  β-D-fructose 6P,Transketolase,2.2.1.1,NCU05151,NCU05151,True
+Pentose phosphate pathway,D-xylulose 5P + formaldehyde ---> D-glyceraldehyde 3P + Dihydroxyacetone,Transketolase,2.2.1.3,NCU01328,NCU01328,True
+Pentose phosphate pathway,D-ribose ---> D-ribose 5P,Ribokinase,2.7.1.15,NCU04339,NCU04339,True
+Pentose phosphate pathway,D-ribulose ---> D-ribulose 5P,Ribulokinase,2.7.1.47,NCU01701,NCU01701,False
+Pentose catabolic pathway,L-arabinose ---> L-arabitol,D-xylose reductase,1.1.1.21,NCU08384,NCU08384,True
+Pentose catabolic pathway,L-arabinose ---> L-arabitol,D-xylose reductase,1.1.1.21,NCU04510,NCU04510,True
+Pentose catabolic pathway,L-arabinose ---> L-arabitol,D-xylose reductase,1.1.1.21,NCU01906,NCU01906,False
+Pentose catabolic pathway,L-arabitol ---> L-xylulose,L-arabitol-dehydrogenase,1.1.1.12,NCU00643,NCU00643,True
+Pentose catabolic pathway,L-arabitol ---> L-xylulose,Xylitol dehydrogenase,1.1.1.12,NCU00891,NCU00891,True
+Pentose catabolic pathway,L-xylulose ---> xylitol,L-xylulose reductases,1.1.1.10,NCU08943,NCU08943,False
+Pentose catabolic pathway,L-xylulose ---> xylitol,L-xylulose reductases,1.1.1.10,NCU03803,NCU03803,False
+Pentose catabolic pathway,D-xylose ---> xylitol,D-xylose reductase,1.1.1.307,NCU08384,NCU08384,True
+Pentose catabolic pathway,D-xylose ---> xylitol,D-xylose reductase,1.1.1.307,NCU04510,NCU04510,True
+Pentose catabolic pathway,D-xylose ---> xylitol,D-xylose reductase,1.1.1.307,NCU01906,NCU01906,False
+Pentose catabolic pathway,xylitol ---> D-xylulose,L-arabitol-4-dehydrogenase,1.1.1.9,NCU00643,NCU00643,True
+Pentose catabolic pathway,xylitol ---> D-xylulose,Xylitol dehydrogenase,1.1.1.9,NCU00891,NCU00891,True
+Pentose catabolic pathway,xylitol ---> D-xylulose, Galactitol dehydrogenase,1.1.1.9,NCU01905,NCU01905,True
+Pentose catabolic pathway,xylitol ---> D-xylulose, Galactitol dehydrogenase,1.1.1.9,NCU07022,NCU07022,True
+Pentose catabolic pathway,D-xylulose ---> D-xylulose 5P,D-xylulose kinase,2.7.1.17,NCU11353,NCU11353,True
+Mannose metabolism,D-mannose ---> D-mannose 6P ,Hexokinase,2.7.1.7,NCU02542,NCU02542,True
+Mannose metabolism,D-mannose ---> D-mannose 6P ,Hexokinase,2.7.1.7,NCU06996,NCU06996,True
+Mannose metabolism,D-mannose ---> D-mannose 6P ,Hexokinase,2.7.1.7,NCU04728,NCU04728,True
+Mannose metabolism,β-D-fructose 6-P <--> D-mannose 6P ,Mannose 6-phosphate isomerase,5.3.1.8,NCU07165,NCU07165,True
+Mannose metabolism,β-D-fructose 6-P <--> D-mannose 6P ,Mannose 6-phosphate isomerase,5.3.1.8,NCU02322,NCU02322,True
+Mannose metabolism,D-mannose 6P ---> α-D-mannose 1P,Phosphomannomutase,5.4.2.8,NCU02829,NCU02829,False
+Mannose metabolism,α-D-mannose 1P ---> GDP-α-D-mannose,Guanylyltransferase,2.7.7.13,NCU05937,NCU05937,False
+Mannose metabolism,α-D-mannose 1P ---> GDP-α-D-mannose,Guanylyltransferase,2.7.7.13,NCU06003,NCU06003,False
+Mannose metabolism,α-D-mannose 1P ---> GDP-α-D-mannose,Guanylyltransferase,2.7.7.13,NCU02414,NCU02414,False
+L-rhamnose metabolism,"L-rhamnose ---> L-rhamnono-1,4-lactone",L-rhamnose-1-dehydrogenase,1.1.1.173,NCU09035,NCU09035,False
+L-rhamnose metabolism,"L-rhamnono-1,4-lactone ---> L-rhamnonate",L-rhamnonic acid lactonase,3.1.1.65,NCU03605,NCU03605,False
+L-rhamnose metabolism,L-rhamnonate ---> 2-dehydro-3-deoxy-L-rhamnonate,L-rhamnonate dehydratase,4.2.1.90,NCU09034,NCU09034,False
+L-rhamnose metabolism,2-dehydro-3-deoxy-L-rhamnonate ---> pyruvate,2-keto-3-deoxy-L-rhamnonate aldolase,4.1.2.53,NCU03086,NCU03086,False
+Leloir,β-D-galactose ---> α-D-galactose,Galactose mutarotase (aldose 1-epimerase),5.1.3.3,NCU08516,NCU08516,True
+Leloir,β-D-galactose ---> α-D-galactose,Galactose mutarotase (aldose 1-epimerase),5.1.3.3,NCU09705,NCU09705,True
+Leloir,β-D-galactose ---> α-D-galactose,Galactose mutarotase (aldose 1-epimerase),5.1.3.3,NCU02786,NCU02786,True
+Leloir,β-D-galactose ---> α-D-galactose,Galactose mutarotase (aldose 1-epimerase),5.1.3.3,NCU08398,NCU08398,True
+Leloir,β-D-galactose ---> α-D-galactose,Galactose mutarotase (aldose 1-epimerase),5.1.3.3,NCU06156,NCU06156,False
+Leloir,α-D-galactose ---> α-D-galactose 1P,Galactokinase,2.7.1.6,NCU08687,NCU08687,True
+Leloir,α-D-galactose 1P ---> α-D-glucopyranose 1P,D-galactose-1-phosphate uridylyl transferase,2.7.7.12,NCU04460,NCU04460,True
+Leloir,α-D-glucose 1P ---> D-glucose 6P,Phosphoglucomutase,5.4.2.2,NCU10058,NCU10058,True
+Leloir,α-D-glucose 1P ---> D-glucose 6P,Phosphoglucomutase,5.4.2.2,NCU07458,NCU07458,True
+Leloir,UDP-α-D-glucose <--> UDP-α-D-galactose,UDP-galactose 4-epimerase,5.1.3.2,NCU04442,NCU04442,True
+Leloir,UDP-α-D-glucose <--> UDP-α-D-galactose,UDP-galactose 4-epimerase,5.1.3.2,NCU05133,NCU05133,True
+Leloir,UDP-α-D-glucose <--> UDP-α-D-galactose,UDP-galactose 4-epimerase,5.1.3.2,NCU11417,NCU11417,False
+Leloir,UDP-α-D-glucose <--> UDP-α-D-galactose,UDP-galactose 4-epimerase,5.1.3.2,NCU08549,NCU08549,True
+Oxidoreductive pathway,D-galactose ---> galactitol,UDP-galactose 4-epimerase,1.1.1.21,NCU08384,NCU08384,True
+Oxidoreductive pathway,D-galactose ---> galactitol,D-xylose reductase,1.1.1.21,NCU04510,NCU04510,True
+Oxidoreductive pathway,galactitol ---> L-xylo-3-hexulose,Galactitol dehydrogenase,1.1.1.-,NCU00643,NCU00643,True
+Oxidoreductive pathway,D-sorbitol ---> keto-D-fructose,Sorbitol dehydrogenase,1.1.1.14,NCU00891,NCU00891,True
+Oxidoreductive pathway,D-sorbitol ---> keto-D-fructose,Sorbitol dehydrogenase,1.1.1.14,NCU01905,NCU01905,True
+Oxidoreductive pathway,D-sorbitol ---> keto-D-fructose,Sorbitol dehydrogenase,1.1.1.14,NCU00643,NCU00643,True
+Oxidoreductive pathway,D-sorbitol ---> keto-D-fructose,Sorbitol dehydrogenase,1.1.1.14,NCU07022,NCU07022,True
+Oxidoreductive pathway,β-D-fructofuranose ---> β-D-fructofuranose 6P,Hexokinase,2.7.1.4,NCU02542,NCU02542,True
+Oxidoreductive pathway,β-D-fructofuranose ---> β-D-fructofuranose 6P,Hexokinase,2.7.1.4,NCU06996,NCU06996,True
+Oxidoreductive pathway,β-D-fructofuranose ---> β-D-fructofuranose 6P,Hexokinase,2.7.1.4,NCU04728,NCU04728,True
+D-galacturonic acid,D-galacturonate ---> L-galactonate,D-galacturonic acid reductase,1.1.1.365,NCU09533,NCU09533,False
+D-galacturonic acid,D-galacturonate ---> L-galactonate,D-galacturonic acid reductase,1.1.1.365,NCU01906,NCU01906,False
+D-galacturonic acid,L-galactonate ---> 2-dehydro-3-deoxy-L-galactonate,L-galactonate dehydratase,4.2.1.146,NCU07064,NCU07064,False
+D-galacturonic acid,2-dehydro-3-deoxy-L-galactonate ---> L-glyceraldehyde,2-keto-3-deoxy-L-galactonate aldolase,4.1.2.54,NCU09532,NCU09532,False
+Glycerol,glycerol ---> glycerol 3P,Glycerol kinase,2.7.1.30,NCU06005,NCU06005,True
+Glycerol,glycerol 3P ---> dihydroxyacetone P,Glycerol 3-phosphate dehydrogenase,1.1.5.3,NCU05454,NCU05454,True
+Glycerol,dihydroxyacetone P ---> glycerol 3P,Glycerol 3-phosphate dehydrogenase,1.1.1.8,NCU00742,NCU00742,True
+Glycerol,glycerol 3P ---> glycerol,Glycerol 1-phosphatase,3.1.3.21,NCU03068,NCU03068,False
+Glycerol,glycerol ---> dihydroxyacetone,Glycerol dehydrogenase,1.1.1.156,NCU04923,NCU04923,True
+Glycerol,dihydroxyacetone ---> dihydroxyacetone P,Dihydroxyacetone kinase,2.7.1.29,NCU03779,NCU03779,True
+Glycerol,dihydroxyacetone ---> dihydroxyacetone P,Dihydroxyacetone kinase,2.7.1.29,NCU04400,NCU04400,True
+D-glucuronic acid,D-glucuronate ---> L-gulonate,D-glucuronate reductase,1.1.1.19,NCU09533,NCU09533,False
+D-glucuronic acid,D-glucuronate ---> L-gulonate,D-glucuronate reductase,1.1.1.19,NCU01906,NCU01906,False
+D-glucuronic acid,D-glucuronate ---> L-gulonate,D-glucuronate reductase,1.1.1.19,NCU01704,NCU01704,False
+D-glucuronic acid,D-glucuronate ---> L-gulonate,D-glucuronate reductase,1.1.1.19,NCU07080,NCU07080,False
+D-glucuronic acid,2-keto-L-gulonate ---> L-idonate,2-keto-L-gulonate reductase,1.1.1.-,NCU01078,NCU01078,False
+D-glucuronic acid,2-keto-L-gulonate ---> L-idonate,2-keto-L-gulonate reductase,1.1.1.-,NCU07931,NCU07931,True
+D-glucuronic acid,2-keto-L-gulonate ---> L-idonate,2-keto-L-gulonate reductase,1.1.1.-,NCU01439,NCU01439,True
+D-glucuronic acid,2-keto-L-gulonate ---> L-idonate,2-keto-L-gulonate reductase,1.1.1.-,NCU03813,NCU03813,True
+D-glucuronic acid,L-idonate ---> 5-keto-D-gluconate,L-idonate-5-dehydrogenase,1.1.1.264/1.1.1.366,NCU01905,NCU01905,True
+D-glucuronic acid,L-idonate ---> 5-keto-D-gluconate,L-idonate-5-dehydrogenase,1.1.1.264/1.1.1.366,NCU07022,NCU07022,True
+D-glucuronic acid,5-keto-D-gluconate ---> D-gluconate,5-keto-gluconate reductase,1.1.1.69,NCU01904,NCU01904,True
+D-glucuronic acid,5-keto-D-gluconate ---> D-gluconate,5-keto-gluconate reductase,1.1.1.69,NCU02097,NCU02097,True
+D-glucuronic acid,5-keto-D-gluconate ---> D-gluconate,5-keto-gluconate reductase,1.1.1.69,NCU00414,NCU00414,True
+D-glucuronic acid,5-keto-D-gluconate ---> D-gluconate,5-keto-gluconate reductase,1.1.1.69,NCU07242,NCU07242,False
+D-gluconic acid,"D-glucose ---> D-glucono-1,5-lactone",glucose oxidase,1.1.3.4,NCU09798,NCU09798,False
+D-gluconic acid,"D-glucono-1,5-lactone ---> D-gluconate","D-glucono-1,5-lactone lactonodehydrolase or gluconolactonase",3.1.1.17,NCU07143,NCU07143,True
+D-gluconic acid,"D-glucono-1,5-lactone ---> D-gluconate","D-glucono-1,5-lactone lactonodehydrolase or gluconolactonase",3.1.1.17,NCU00326,NCU00326,False
+D-gluconic acid,D-gluconate ---> D-gluconate 6P,Gluconate kinase,2.7.1.12,NCU02702,NCU02702,True
+D-gluconic acid,D-gluconate ---> D-gluconate 6P,Gluconate kinase,2.7.1.12,NCU07626,NCU07626,False
+TCA,pyruvate + hydrogencarbonate + ATP ---> oxaloacetate + ADP +phosphate + H+,Pyruvate carboxylase,6.4.1.1,NCU02505,NCU02505,True
+TCA,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU03004,NCU03004,True
+TCA,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU07659,NCU07659,True
+TCA,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU02407,NCU02407,True
+TCA,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU06482,NCU06482,True
+TCA,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU00050,NCU00050,False
+TCA,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU03913,NCU03913,True
+TCA,oxaloacetate + acetyl-CoA + H2O ---> citrate + coenzyme A + H+,2-methylcitrate synthase,2.3.3.1/2.3..3.3/2.3.3.16,NCU02482,NCU02482,True
+TCA,oxaloacetate + acetyl-CoA + H2O ---> citrate + coenzyme A + H+,Citrate synthase,2.3.3.1/2.3..3.3/2.3.3.16,NCU01692,NCU01692,True
+TCA,citrate ---> cis-aconitate + H2O / cis-aconitate + H2O ---> D-threo-isocitrate,Aconitate hydratase,4.2.1.3,NCU02366,NCU02366,True
+TCA,citrate ---> cis-aconitate + H2O / cis-aconitate + H2O ---> D-threo-isocitrate,Aconitate hydratase,4.2.1.3,NCU04280,NCU04280,True
+TCA,D-threo-isocitrate + NAD+ ---> 2oxoglutarate + NADH + H+,Isocitrate dehydrogenase,1.1.1.42/1.1.1.41,NCU03857,NCU03857,False
+TCA,D-threo-isocitrate + NAD+ ---> 2oxoglutarate + NADH + H+,Isocitrate dehydrogenase,1.1.1.42/1.1.1.41,NCU07697,NCU07697,True
+TCA,D-threo-isocitrate + NAD+ ---> 2oxoglutarate + NADH + H+,Isocitrate dehydrogenase,1.1.1.42/1.1.1.41,NCU00775,NCU00775,True
+TCA,oxoglutarate + NAD+ + coenzyme A  ---> succinyl-CoA + NADH + CO2,2-oxoglutarate dehydrogenase complex,1.2.4.2/2.3.1.61/1.8.1.4 (1.2.1.105),NCU05425,NCU05425,True
+TCA,oxoglutarate + NAD+ + coenzyme A  ---> succinyl-CoA + NADH + CO2,2-oxoglutarate dehydrogenase complex,1.2.4.2/2.3.1.61/1.8.1.4 (1.2.1.105),NCU02438,NCU02438,True
+TCA,oxoglutarate + NAD+ + coenzyme A  ---> succinyl-CoA + NADH + CO2,2-oxoglutarate dehydrogenase complex,1.2.4.2/2.3.1.61/1.8.1.4 (1.2.1.105),NCU02407,NCU02407,True
+TCA,oxoglutarate + NAD+ + coenzyme A  ---> succinyl-CoA + NADH + CO2,2-oxoglutarate dehydrogenase complex,1.2.4.2/2.3.1.61/1.8.1.4 (1.2.1.105),NCU08917,NCU08917,False
+TCA,oxoglutarate + NAD+ + coenzyme A  ---> succinyl-CoA + NADH + CO2,2-oxoglutarate dehydrogenase complex,1.2.4.2/2.3.1.61/1.8.1.4 (1.2.1.105),NCU01665,NCU01665,False
+TCA,succinyl-CoA + GDP/ADP + phosphate ---> succinate + coenzyme A + GTP/ATP,Succinate-CoA ligase,6.2.1.4/6.2.1.5,NCU08471,NCU08471,True
+TCA,succinyl-CoA + GDP/ADP + phosphate ---> succinate + coenzyme A + GTP/ATP,Succinate-CoA ligase,6.2.1.4/6.2.1.5,NCU01227,NCU01227,True
+TCA,succinyl-CoA + GDP/ADP + phosphate ---> succinate + coenzyme A + GTP/ATP,Succinate-CoA ligase,6.2.1.4/6.2.1.5,NCU06785,NCU06785,True
+TCA,succinyl-CoA + GDP/ADP + phosphate ---> succinate + coenzyme A + GTP/ATP,Succinate-CoA ligase,6.2.1.4/6.2.1.5,NCU09810,NCU09810,True
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU07756,NCU07756,True
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU03031,NCU03031,True
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU08336,NCU08336,True
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU00959,NCU00959,True
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU04649,NCU04649,False
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU02580,NCU02580,False
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU06042,NCU06042,False
+TCA,succinate + an electron-transfer quinone ---> fumarate +  an electron-transfer quinol,Succinate dehydrogenase,1.3.5.1,NCU08124,NCU08124,False
+TCA,fumarate + H2O ---> (S)-malate,Fumarate hydratase,4.2.1.2,NCU10008,NCU10008,True
+TCA,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU06211,NCU06211,True
+TCA,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU04899,NCU04899,True
+TCA,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU05586,NCU05586,False
+TCA,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU02906,NCU02906,True
+TCA,oxaloacetate + H2O ---> oxalate + acetate + H+,Oxaloacetate acetylhydrolase,3.7.1.1,NCU00187,NCU00187,True
+TCA,acetate + ATP + coenzyme A ---> acetyl-CoA + AMP + diphosphate,Acetyl-CoA synthetase,6.2.1.1,NCU06836,NCU06836,True
+TCA,acetate + ATP + coenzyme A ---> acetyl-CoA + AMP + diphosphate,Acetyl-CoA synthetase,6.2.1.1,NCU01417,NCU01417,True
+TCA,acetate + ATP + coenzyme A ---> acetyl-CoA + AMP + diphosphate,Acetyl-CoA synthetase,6.2.1.1,NCU07231,NCU07231,False
+Glyoxylate cycle,pyruvate + hydrogencarbonate + ATP ---> oxaloacetate + ADP +phosphate + H+,Pyruvate carboxylase,6.4.1.1,NCU02505,NCU02505,True
+Glyoxylate cycle,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU03004,NCU03004,True
+Glyoxylate cycle,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU07659,NCU07659,True
+Glyoxylate cycle,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU02407,NCU02407,True
+Glyoxylate cycle,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU06482,NCU06482,True
+Glyoxylate cycle,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU00050,NCU00050,False
+Glyoxylate cycle,pyruvate ---> acetyl-CoA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU03913,NCU03913,True
+Glyoxylate cycle,glyoxylate + acetyl-CoA +H2O ---> (S)-malate + coenzyme A + H+,Malate synthase,2.3.3.9,NCU10007,NCU10007,True
+Glyoxylate cycle,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU06211,NCU06211,True
+Glyoxylate cycle,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU04899,NCU04899,True
+Glyoxylate cycle,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU05586,NCU05586,False
+Glyoxylate cycle,(S)-malate + NAD+ ---> oxaloacetate + NADH + H+,Malate dehydrogenase,1.1.1.37,NCU02906,NCU02906,True
+Glyoxylate cycle,oxaloacetate + acetyl-CoA + H2O ---> citrate + coenzyme A + H+,2-methylcitrate synthase,2.3.3.1/2.3..3.3/2.3.3.16,NCU02482,NCU02482,True
+Glyoxylate cycle,oxaloacetate + acetyl-CoA + H2O ---> citrate + coenzyme A + H+,Citrate synthase,2.3.3.1/2.3..3.3/2.3.3.16,NCU01692,NCU01692,True
+Glyoxylate cycle,citrate ---> cis-aconitate + H2O / cis-aconitate + H2O ---> D-threo-isocitrate,Aconitate hydratase,4.2.1.3,NCU02366,NCU02366,True
+Glyoxylate cycle,citrate ---> cis-aconitate + H2O / cis-aconitate + H2O ---> D-threo-isocitrate,Aconitate hydratase,4.2.1.3,NCU04280,NCU04280,True
+Glyoxylate cycle,D-threo-isocitrate ---> succinate + glyoxylate,Isocitrate lyase,4.1.3.1,NCU04230,NCU04230,True
+Glyoxylate cycle,D-threo-isocitrate ---> succinate + glyoxylate,Isocitrate lyase,4.1.3.1,NCU02481,NCU02481,False
+Glyoxylate cycle,oxaloacetate + H2O ---> oxalate + acetate + H+,Oxaloacetate acetylhydrolase,3.7.1.1,NCU00187,NCU00187,True
+Glyoxylate cycle,acetate + ATP + coenzyme A ---> acetyl-CoA + AMP + diphosphate,Acetyl-CoA synthetase,6.2.1.1,NCU06836,NCU06836,True
+Glyoxylate cycle,acetate + ATP + coenzyme A ---> acetyl-CoA + AMP + diphosphate,Acetyl-CoA synthetase,6.2.1.1,NCU01417,NCU01417,True
+Glyoxylate cycle,acetate + ATP + coenzyme A ---> acetyl-CoA + AMP + diphosphate,Acetyl-CoA synthetase,6.2.1.1,NCU07231,NCU07231,False

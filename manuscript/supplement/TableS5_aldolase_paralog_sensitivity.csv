@@ -1,0 +1,10 @@
+variant,design,xylose,worst_sugar,mean_aa,mean_organic
+as_built,WT,1.0,1.0,1.0,1.0
+as_built,D1 (PFK+G6PDH),0.97,0.0,0.96,0.97
+as_built,fba1+fba2,0.97,0.91,0.0,0.0
+as_built,D2' (fba1+fba2+G6PDH),0.97,0.0,-0.0,0.0
+NCU09470_hypothetically_added_as_isozyme,WT,1.0,1.0,1.0,1.0
+NCU09470_hypothetically_added_as_isozyme,D1 (PFK+G6PDH),0.97,0.0,0.96,0.97
+NCU09470_hypothetically_added_as_isozyme,fba1+fba2,1.0,1.0,1.0,1.0
+NCU09470_hypothetically_added_as_isozyme,D2' (fba1+fba2+G6PDH),1.0,0.97,0.96,0.97
+NCU09470_hypothetically_added_as_isozyme,D2'+NCU09470 (4 genes),0.97,0.0,-0.0,0.0

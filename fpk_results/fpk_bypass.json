@@ -1,0 +1,31 @@
+{
+  "found": "iJDZ836 contains only the X5P form of phosphoketolase (PHOSPHOKETOLASE-RXN-L2R: Pi + xylulose-5-P -> acetyl-P + GAP + H2O), which is not a hexose-phosphate exit. The F6P form, which dual-specificity phosphoketolases also catalyse, is absent and would bypass both designs.",
+  "phosphoketolase_genes": [
+    "NCU05151.5",
+    "NCU06123.5"
+  ],
+  "designs_selective": {
+    "base": {
+      "WT": false,
+      "D1": true,
+      "D2prime": true,
+      "D2prime_plus_pk": true,
+      "D1_plus_pk": true
+    },
+    "with_F6P_phosphoketolase": {
+      "WT": false,
+      "D1": true,
+      "D2prime": true,
+      "D2prime_plus_pk": true,
+      "D1_plus_pk": true
+    }
+  },
+  "sugar_max_with_fpk": {
+    "WT": 1.0,
+    "D1": 0.0,
+    "D2prime": 0.0,
+    "D2prime_plus_pk": 0.0,
+    "D1_plus_pk": 0.0
+  },
+  "mitigation": "deleting NCU05151 and NCU06123 alongside the design restores selectivity if the bypass is real; this would make D2' a five-gene design"
+}

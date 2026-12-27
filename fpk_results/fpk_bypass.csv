@@ -1,0 +1,11 @@
+scenario,design,xylose_rel,sugar_max_rel,selective,aa_mean,organic_mean,alpha-glucose,beta-glucose,fructose,galactose,sucrose,maltose,lactose
+base,WT,1.0,1.0,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+base,D1,0.967,0.0,True,0.9604,0.9692,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+base,D2prime,0.967,0.0,True,-0.0,-0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+base,D2prime_plus_pk,0.6693,0.0,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+base,D1_plus_pk,0.6693,0.0,True,0.9604,0.9692,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+with_F6P_phosphoketolase,WT,1.0,1.0,False,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+with_F6P_phosphoketolase,D1,0.967,0.0,True,0.9604,0.9692,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+with_F6P_phosphoketolase,D2prime,0.967,0.0,True,-0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+with_F6P_phosphoketolase,D2prime_plus_pk,0.6693,0.0,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+with_F6P_phosphoketolase,D1_plus_pk,0.6693,0.0,True,0.9604,0.9692,0.0,0.0,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,11 @@
+2026-11-20 22:22:52,485 INFO WT xylose growth = 0.8540
+2026-11-20 22:22:52,485 INFO Supporting conditions: 21 / 38.  Non-supporting (excluded): ['sugar:maltotetraose', 'aa:Arg', 'aa:Asn', 'aa:Cys', 'aa:Gly', 'aa:His', 'aa:Leu', 'aa:Lys', 'aa:Met', 'aa:Phe', 'aa:Trp', 'aa:Tyr', 'organic:glutarate', 'organic:quinate', 'organic:myo-inositol', 'organic:xylitol', 'organic:citrate']
+2026-11-20 22:23:03,410 INFO Candidate gene pool: 189 genes
+2026-11-20 22:23:03,450 INFO Gene classes (identical single-KO phenotype): 64 unique among 189 genes; 66 genes have NO single-KO effect (redundant isozymes)
+2026-11-20 22:23:03,451 INFO Solving 64 unique single-KO sets ...
+2026-11-20 22:23:22,998 INFO Single-KO viable on xylose: 181 / 189 (8 xylose-lethal removed)
+2026-11-20 22:23:23,001 INFO Enumerating 16290 pairs and computing blocked-reaction sets ...
+2026-11-20 22:23:25,906 INFO Unique blocked-reaction sets among pairs: 1553  (degeneracy factor 10.5x)
+2026-11-20 22:23:25,907 INFO Solving 1497 new unique sets (x 38 conditions) on 7 workers ...
+2026-11-20 22:28:08,943 INFO Solves finished in 5.3 min
+2026-11-20 22:28:09,336 INFO DONE. 16290 pairs -> 1553 unique phenotypes. Total 5.3 min.

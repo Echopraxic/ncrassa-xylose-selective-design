@@ -1,0 +1,71 @@
+2026-11-20 22:42:42,178 [curated/glucose] candidates: 696 genes + 245 gene-less reactions
+2026-11-20 22:42:52,970   it 10 |K|=1 leaking=2 cons=243 (21s)
+2026-11-20 22:42:58,170   it 20 |K|=1 leaking=2 cons=288 (26s)
+2026-11-20 22:43:03,353   it 30 |K|=1 leaking=2 cons=360 (31s)
+2026-11-20 22:43:08,928   it 40 |K|=2 leaking=2 cons=389 (37s)
+2026-11-20 22:43:12,886   it 47: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:14,279   it 50: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:43:14,937   it 52: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:16,185   it 55: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:16,273   it 56: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:17,490   it 59: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:43:18,185   it 60 |K|=2 leaking=2 cons=448 (46s)
+2026-11-20 22:43:20,478   it 64: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:22,282   it 67: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:22,395   it 68: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:24,114   it 70 |K|=2 leaking=2 cons=471 (52s)
+2026-11-20 22:43:25,090   it 72: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:25,252   it 73: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:26,200   it 75: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:26,478   it 76: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:43:29,414   it 80 |K|=2 leaking=2 cons=491 (57s)
+2026-11-20 22:43:29,596   it 81: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:43:32,252   it 85: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:33,345   it 87: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:36,293   it 90 |K|=2 leaking=2 cons=511 (64s)
+2026-11-20 22:43:45,316   it 100 |K|=2 leaking=2 cons=531 (73s)
+2026-11-20 22:43:58,016   it 110 |K|=2 leaking=2 cons=551 (86s)
+2026-11-20 22:43:59,230   it 112: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:43:59,403   it 113: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:44:01,272   it 116: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:01,630   it 117: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:02,003   it 118: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:03,161   it 120: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:04,201   it 122: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:06,262   it 125: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:44:11,636   it 130 |K|=2 leaking=2 cons=589 (100s)
+2026-11-20 22:44:16,712   it 137: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:17,704   it 139: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:18,547   it 140 |K|=2 leaking=2 cons=607 (107s)
+2026-11-20 22:44:26,052   it 148: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:44:27,811   it 150 |K|=2 leaking=2 cons=626 (116s)
+2026-11-20 22:44:37,700   it 160 |K|=2 leaking=2 cons=652 (126s)
+2026-11-20 22:44:38,986   it 162: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:44:48,605   it 170 |K|=2 leaking=2 cons=675 (137s)
+2026-11-20 22:44:52,612   it 174: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:45:00,680   it 180 |K|=2 leaking=2 cons=700 (149s)
+2026-11-20 22:45:12,796   it 190 |K|=2 leaking=2 cons=720 (161s)
+2026-11-20 22:45:15,816   it 192: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:45:23,559   it 200 |K|=2 leaking=2 cons=739 (172s)
+2026-11-20 22:45:29,005   it 205: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:45:35,928   it 210 |K|=2 leaking=2 cons=758 (184s)
+2026-11-20 22:45:39,604   it 214: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:45:49,874   it 220 |K|=2 leaking=2 cons=777 (198s)
+2026-11-20 22:46:06,403   it 230 |K|=2 leaking=2 cons=797 (214s)
+2026-11-20 22:46:26,577   it 240 |K|=2 leaking=2 cons=817 (235s)
+2026-11-20 22:46:34,722   it 247: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:46:38,054   it 250 |K|=2 leaking=2 cons=836 (246s)
+2026-11-20 22:46:53,312   it 260 |K|=2 leaking=2 cons=856 (261s)
+2026-11-20 22:46:56,636   it 263: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:47:07,394   it 270 |K|=2 leaking=2 cons=875 (275s)
+2026-11-20 22:47:23,992   it 280: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:47:41,609   it 290 |K|=2 leaking=2 cons=921 (310s)
+2026-11-20 22:47:42,715   it 291: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:47:53,408 SOLUTION 1  |K|=2  xylose=1.00  K=['NCU00837.5', 'NCU03922.5']
+2026-11-20 22:47:58,054   it 296: |K|=2 kills xylose (-0.00); forbid 2-subset
+2026-11-20 22:48:06,389   it 300 |K|=2 leaking=2 cons=938 (334s)
+2026-11-20 22:48:07,711   it 301: |K|=2 kills xylose (0.00); forbid 2-subset
+2026-11-20 22:48:32,995   it 310 |K|=2 leaking=2 cons=967 (361s)
+2026-11-20 22:49:04,501   it 320 |K|=2 leaking=2 cons=990 (393s)
+2026-11-20 22:49:39,683   it 330 |K|=2 leaking=2 cons=1010 (428s)
+2026-11-20 22:49:46,204   it 333: |K|=2 kills xylose (-0.00); forbid 2-subset

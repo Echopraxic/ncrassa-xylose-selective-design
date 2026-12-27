@@ -1,0 +1,49 @@
+stock: 108 minimal triples | v0.2: 55
+shared 52 | stock-only 56 | v0.2-only 3
+phenotypes stock {'xylose-only': 105, 'sugar-null': 3}
+phenotypes v0.2 {'xylose-only': 54, 'sugar-null': 1}
+v0.2-only triples:
+  ('NCU00837', 'NCU04401', 'NCU07807') xylose-only
+  ('NCU03100', 'NCU04401', 'NCU07807') xylose-only
+  ('NCU04401', 'NCU07807', 'NCU09111') xylose-only
+stock-only triples (first 40):
+  ('G2T-7', 'NCU00585', 'NCU01333') xylose-only
+  ('G2T-7', 'NCU00585', 'NCU02693') xylose-only
+  ('G2T-7', 'NCU00585', 'NCU03006') xylose-only
+  ('G2T-7', 'NCU00585', 'NCU04156') xylose-only
+  ('G2T-7', 'NCU00585', 'NCU05991') xylose-only
+  ('G2T-7', 'NCU00585', 'NCU06207') xylose-only
+  ('G2T-7', 'NCU00585', 'NCU06402') xylose-only
+  ('G2T-7', 'NCU00585', 'NCU08762') xylose-only
+  ('G2T-7', 'NCU01333', 'NCU01427') xylose-only
+  ('G2T-7', 'NCU01427', 'NCU02693') xylose-only
+  ('G2T-7', 'NCU01427', 'NCU03006') xylose-only
+  ('G2T-7', 'NCU01427', 'NCU04156') xylose-only
+  ('G2T-7', 'NCU01427', 'NCU05991') xylose-only
+  ('G2T-7', 'NCU01427', 'NCU06207') xylose-only
+  ('G2T-7', 'NCU01427', 'NCU06402') xylose-only
+  ('G2T-7', 'NCU01427', 'NCU08762') xylose-only
+  ('G2T-7', 'NCU07550', 'NCU10106') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU01333') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU02693') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU03006') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU04156') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU05991') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU06207') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU06402') xylose-only
+  ('G2T-8', 'NCU00585', 'NCU08762') xylose-only
+  ('G2T-8', 'NCU01333', 'NCU01427') xylose-only
+  ('G2T-8', 'NCU01427', 'NCU02693') xylose-only
+  ('G2T-8', 'NCU01427', 'NCU03006') xylose-only
+  ('G2T-8', 'NCU01427', 'NCU04156') xylose-only
+  ('G2T-8', 'NCU01427', 'NCU05991') xylose-only
+  ('G2T-8', 'NCU01427', 'NCU06207') xylose-only
+  ('G2T-8', 'NCU01427', 'NCU06402') xylose-only
+  ('G2T-8', 'NCU01427', 'NCU08762') xylose-only
+  ('G2T-8', 'NCU07550', 'NCU10106') xylose-only
+  ('NCU00087', 'NCU07143', 'NCU07807') xylose-only
+  ('NCU00519', 'NCU00629', 'NCU03347') sugar-null
+  ('NCU00519', 'NCU00629', 'NCU05752') sugar-null
+  ('NCU00519', 'NCU03347', 'NCU07807') xylose-only
+  ('NCU00519', 'NCU05752', 'NCU07807') xylose-only
+  ('NCU00585', 'NCU01333', 'NCU07483') xylose-only

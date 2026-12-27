@@ -1,0 +1,45 @@
+Pathways,Enzyme description,EC number,ncu
+Glycolysis,,,NCU09470
+Glycolysis,,,NCU11201
+Glycolysis,,,NCU07258
+Glycolysis,,,NCU05116
+Glycolysis,,,NCU09489
+Pentose phosphate pathway,,,NCU07422
+Pentose phosphate pathway,,,NCU11370
+Pentose phosphate pathway,,,NCU10107
+Pentose phosphate pathway,Ribulokinase,2.7.1.47,NCU01701
+Pentose catabolic pathway,,,NCU01906
+Pentose catabolic pathway,L-xylulose reductases,1.1.1.10,NCU08943
+Pentose catabolic pathway,,,NCU03803
+Mannose metabolism,Phosphomannomutase,5.4.2.8,NCU02829
+Mannose metabolism,Guanylyltransferase,2.7.7.13,NCU05937
+Mannose metabolism,,,NCU06003
+Mannose metabolism,,,NCU02414
+L-rhamnose metabolism,L-rhamnose-1-dehydrogenase,1.1.1.173,NCU09035
+L-rhamnose metabolism,L-rhamnonic acid lactonase,3.1.1.65,NCU03605
+L-rhamnose metabolism,L-rhamnonate dehydratase,4.2.1.90,NCU09034
+L-rhamnose metabolism,2-keto-3-deoxy-L-rhamnonate aldolase,4.1.2.53,NCU03086
+Leloir,,,NCU06156
+Leloir,,,NCU11417
+D-galacturonic acid,D-galacturonic acid reductase,1.1.1.365,NCU09533
+D-galacturonic acid,L-galactonate dehydratase,4.2.1.146,NCU07064
+D-galacturonic acid,2-keto-3-deoxy-L-galactonate aldolase,4.1.2.54,NCU09532
+Glycerol,Glycerol 1-phosphatase,3.1.3.21,NCU03068
+D-glucuronic acid,,,NCU01704
+D-glucuronic acid,,,NCU07080
+D-glucuronic acid,2-keto-L-gulonate reductase,1.1.1.-,NCU01078
+D-glucuronic acid,,,NCU07242
+D-gluconic acid,glucose oxidase,1.1.3.4,NCU09798
+D-gluconic acid,,,NCU00326
+D-gluconic acid,,,NCU07626
+TCA,,,NCU00050
+TCA,Isocitrate dehydrogenase,1.1.1.42/1.1.1.41,NCU03857
+TCA,,,NCU08917
+TCA,,,NCU01665
+TCA,,,NCU04649
+TCA,,,NCU02580
+TCA,,,NCU06042
+TCA,,,NCU08124
+TCA,,,NCU05586
+TCA,,,NCU07231
+Glyoxylate cycle,,,NCU02481

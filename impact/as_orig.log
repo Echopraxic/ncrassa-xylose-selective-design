@@ -1,0 +1,44 @@
+
+=== as published ===
+                                           design  n_genes  xylose  sugar_max    aa  organic  selective
+                        D1  PFK + G6PDH(NCU09111)        2   0.967        0.0  0.96    0.969       True
+                                D2  fba-1 + G6PDH        2   0.967        0.0 -0.00    0.000       True
+                        D2' fba-1 + fba-2 + G6PDH        3   0.967        0.0  0.00   -0.000       True
+                  oxPPP via 6PGDH: PFK + NCU00837        2   0.967        0.0  0.96    0.969       True
+       oxPPP via 6PGDH: PFK + NCU00837 + NCU03100        3   0.967        0.0  0.96    0.969       True
+                   D2 via 6PGDH: fba-1 + NCU00837        2   0.967        0.0 -0.00   -0.000       True
+D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100        4   0.967        0.0  0.00   -0.000       True
+                          6PGL isozyme pair + PFK        3   0.967        0.0  0.96    0.969       True
+
+=== V1 fba-2 is an aldolase ===
+                                           design  n_genes  xylose  sugar_max    aa  organic  selective
+                        D1  PFK + G6PDH(NCU09111)        2   0.967       0.00  0.96    0.969       True
+                                D2  fba-1 + G6PDH        2   1.000       0.97  0.96    0.969      False
+                        D2' fba-1 + fba-2 + G6PDH        3   0.967       0.00  0.00    0.000       True
+                  oxPPP via 6PGDH: PFK + NCU00837        2   0.967       0.00  0.96    0.969       True
+       oxPPP via 6PGDH: PFK + NCU00837 + NCU03100        3   0.967       0.00  0.96    0.969       True
+                   D2 via 6PGDH: fba-1 + NCU00837        2   1.000       0.97  0.96    0.969      False
+D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100        4   0.967       0.00 -0.00    0.000       True
+                          6PGL isozyme pair + PFK        3   0.967       0.00  0.96    0.969       True
+
+=== V2 6PGDH isozymes ===
+                                           design  n_genes  xylose  sugar_max    aa  organic  selective
+                        D1  PFK + G6PDH(NCU09111)        2   0.967      0.000  0.96    0.969       True
+                                D2  fba-1 + G6PDH        2   0.967      0.000 -0.00    0.000       True
+                        D2' fba-1 + fba-2 + G6PDH        3   0.967      0.000  0.00   -0.000       True
+                  oxPPP via 6PGDH: PFK + NCU00837        2   0.967      0.914  1.00    1.000      False
+       oxPPP via 6PGDH: PFK + NCU00837 + NCU03100        3   0.967      0.000  0.96    0.969       True
+                   D2 via 6PGDH: fba-1 + NCU00837        2   0.967      0.914  0.00   -0.000      False
+D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100        4   0.967      0.000 -0.00   -0.000       True
+                          6PGL isozyme pair + PFK        3   0.967      0.000  0.96    0.969       True
+
+=== V1+V2 ===
+                                           design  n_genes  xylose  sugar_max   aa  organic  selective
+                        D1  PFK + G6PDH(NCU09111)        2   0.967      0.000 0.96    0.969       True
+                                D2  fba-1 + G6PDH        2   1.000      0.970 0.96    0.969      False
+                        D2' fba-1 + fba-2 + G6PDH        3   0.967      0.000 0.00    0.000       True
+                  oxPPP via 6PGDH: PFK + NCU00837        2   0.967      0.914 1.00    1.000      False
+       oxPPP via 6PGDH: PFK + NCU00837 + NCU03100        3   0.967      0.000 0.96    0.969       True
+                   D2 via 6PGDH: fba-1 + NCU00837        2   1.000      1.000 1.00    1.000      False
+D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100        4   0.967      0.000 0.00    0.000       True
+                          6PGL isozyme pair + PFK        3   0.967      0.000 0.96    0.969       True

@@ -1,0 +1,27 @@
+                         xylose  sugars_max  sugars_mean  aa_mean  organic_mean
+PFK only                  0.967       0.914        0.913     1.00         1.000
+G6PDH only (NCU09111.5)   1.000       0.970        0.970     0.96         0.969
+PFK + G6PDH(NCU09111.5)   0.967       0.000        0.000     0.96         0.969
+PFK + G6PDH(G2T-7)        0.967       0.000        0.000     0.96         0.969
+PFK + NCU03100.5          0.967       0.000        0.000     0.96         0.969
+aldolase + NCU00837.5     0.967       0.000        0.000    -0.00         0.000
+
+Per-sugar, PFK+G6PDH(NCU09111.5):
+sugar:alpha-glucose    0.0
+sugar:beta-glucose     0.0
+sugar:fructose         0.0
+sugar:galactose        0.0
+sugar:sucrose          0.0
+sugar:maltose          0.0
+sugar:lactose          0.0
+
+Uptake sweep, PFK+NCU09111.5  (xylose rel | glucose rel):
+     2: xylose 0.964 | glucose 0.000
+     5: xylose 0.966 | glucose 0.000
+    10: xylose 0.967 | glucose 0.000
+    20: xylose 0.967 | glucose 0.000
+    50: xylose 0.967 | glucose 0.000
+   100: xylose 0.968 | glucose 0.000
+   200: xylose 0.913 | glucose 0.000
+
+KO strain: xylose alone 0.826 | xylose + glucose (10+10) 0.988  -> glucose adds +0.162

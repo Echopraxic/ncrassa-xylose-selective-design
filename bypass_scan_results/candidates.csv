@@ -1,0 +1,7 @@
+class,gene,annotation,in_model,expr_xylose,expr_glucose,expr_sucrose,expr_no_carbon,expr_avicel
+aldolase,NCU07807,"fructose bisphosphate aldolase, fba",True,713.1,,1374.8,583.3,455.9
+aldolase,NCU04401,fructose-bisphosphate aldolase,True,132.1,,2.6,11.2,226.1
+g6pdh,NCU09111,glucose-6-phosphate 1-dehydrogenase,True,288.1,,242.9,180.0,179.2
+pfk,NCU00629,6-phosphofructokinase,True,80.4,,247.6,61.0,48.0
+phosphoketolase,NCU06123,phosphoketolase,True,85.6,,12.7,22.7,47.2
+phosphoketolase,NCU05151,phosphoketolase,True,18.9,,1.7,6.9,7.1

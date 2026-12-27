@@ -1,0 +1,6 @@
+model reaction,candidate gene,evidence seen in this project,status
+TRANS-RXN2T-18 alpha-glucose symport,NCU04963 (glt-1),"Sun & Glass 2011: 'high affinity glucose transporter', >5-fold up in Delta-cre-1 (46.8x in Wu S5 table); DAP-seq CRE-1 bound","candidate, not applied"
+TRANS-RXN2T-18 alpha-glucose symport,NCU10021 (hgt-1),"Sun & Glass 2011 list as predicted sugar transporter, CRE-1 repressed (3.6x); DAP-seq bound","candidate, not applied"
+TRANS-RXN2T-18 alpha-glucose / galactose symport,NCU05897 (sut-28),Sun & Glass 2011: 'glucose/galactose transporter' (12.3x in Delta-cre-1); Wu 2020: Delta-sut-28 abolishes rhamnose uptake (used for rhamnose uptake in this merge),"candidate, not applied; dual role means do not exclusive-assign"
+RXN2T-67 fructose uniport,none identified,no gene evidence found in the sources read,open
+TRANS-RXN2T-18 galactose symport,none identified beyond sut-28,no deletion data read,open

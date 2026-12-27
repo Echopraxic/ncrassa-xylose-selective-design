@@ -1,0 +1,32 @@
+{
+  "criterion": {
+    "xylose_min_rel": 0.5,
+    "sugar_max_rel": 0.05,
+    "branch_sugar": "sugar:beta-glucose",
+    "other_sugars": [
+      "sugar:alpha-glucose",
+      "sugar:fructose",
+      "sugar:galactose",
+      "sugar:sucrose",
+      "sugar:maltose",
+      "sugar:lactose"
+    ]
+  },
+  "n_genes": 836,
+  "n_xylose_viable_singles": 696,
+  "n_pairs": 241860,
+  "n_unique_blocked_sets_size1": 417,
+  "n_unique_blocked_sets_size2": 43729,
+  "counts": {
+    "size1_glc_grows": 296,
+    "size1_xyl_dead": 121,
+    "size2_glc_grows": 43662,
+    "size2_xyl_dead": 55,
+    "size2_all_sugars": 12
+  },
+  "n_witness_unique_sets": 0,
+  "n_witness_gene_sets": 0,
+  "certificate_holds": true,
+  "claim": "every gene set of size <= 2 that blocks beta-glucose while retaining xylose also blocks all seven sugars; therefore the glucose-only reduction in triples_search.py loses no minimal all-sugar design of size <= 3",
+  "runtime_min": 4.5
+}

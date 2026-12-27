@@ -1,0 +1,8 @@
+2026-11-20 22:54:38,861 All genes (no keyword pool): 836
+2026-11-20 22:54:49,511 xylose-viable single deletions: 696 / 836
+2026-11-20 22:54:49,558 Pairs: 241860 -> computing blocked sets ...
+2026-11-20 22:55:31,715 Unique blocked-reaction sets: 43729 (5.5x dedupe)  [0.9 min]
+2026-11-20 22:58:36,998 Unique sets passing the criterion: 12  [4.0 min]
+2026-11-20 22:58:37,025 Gene pairs passing: 36
+2026-11-20 22:58:49,691 Design families (distinct minimal reaction-level cuts): 12
+2026-11-20 22:58:49,691 DONE 4.2 min

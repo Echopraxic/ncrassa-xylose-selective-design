@@ -1,0 +1,33 @@
+model,design,n_genes,xylose,sugar_max,aa,organic,selective
+as published,D1  PFK + G6PDH(NCU09111),2,0.967,0.0,0.96,0.969,True
+as published,D2  fba-1 + G6PDH,2,0.967,0.0,-0.0,0.0,True
+as published,D2' fba-1 + fba-2 + G6PDH,3,0.967,0.0,0.0,-0.0,True
+as published,oxPPP via 6PGDH: PFK + NCU00837,2,0.967,0.0,0.96,0.969,True
+as published,oxPPP via 6PGDH: PFK + NCU00837 + NCU03100,3,0.967,0.0,0.96,0.969,True
+as published,D2 via 6PGDH: fba-1 + NCU00837,2,0.967,0.0,-0.0,-0.0,True
+as published,D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100,4,0.967,0.0,0.0,-0.0,True
+as published,6PGL isozyme pair + PFK,3,0.967,0.0,0.96,0.969,True
+V1 fba-2 is an aldolase,D1  PFK + G6PDH(NCU09111),2,0.967,0.0,0.96,0.969,True
+V1 fba-2 is an aldolase,D2  fba-1 + G6PDH,2,1.0,0.97,0.96,0.969,False
+V1 fba-2 is an aldolase,D2' fba-1 + fba-2 + G6PDH,3,0.967,0.0,0.0,0.0,True
+V1 fba-2 is an aldolase,oxPPP via 6PGDH: PFK + NCU00837,2,0.967,0.0,0.96,0.969,True
+V1 fba-2 is an aldolase,oxPPP via 6PGDH: PFK + NCU00837 + NCU03100,3,0.967,0.0,0.96,0.969,True
+V1 fba-2 is an aldolase,D2 via 6PGDH: fba-1 + NCU00837,2,1.0,0.97,0.96,0.969,False
+V1 fba-2 is an aldolase,D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100,4,0.967,0.0,-0.0,0.0,True
+V1 fba-2 is an aldolase,6PGL isozyme pair + PFK,3,0.967,0.0,0.96,0.969,True
+V2 6PGDH isozymes,D1  PFK + G6PDH(NCU09111),2,0.967,0.0,0.96,0.969,True
+V2 6PGDH isozymes,D2  fba-1 + G6PDH,2,0.967,0.0,-0.0,0.0,True
+V2 6PGDH isozymes,D2' fba-1 + fba-2 + G6PDH,3,0.967,0.0,0.0,-0.0,True
+V2 6PGDH isozymes,oxPPP via 6PGDH: PFK + NCU00837,2,0.967,0.914,1.0,1.0,False
+V2 6PGDH isozymes,oxPPP via 6PGDH: PFK + NCU00837 + NCU03100,3,0.967,0.0,0.96,0.969,True
+V2 6PGDH isozymes,D2 via 6PGDH: fba-1 + NCU00837,2,0.967,0.914,0.0,-0.0,False
+V2 6PGDH isozymes,D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100,4,0.967,0.0,-0.0,-0.0,True
+V2 6PGDH isozymes,6PGL isozyme pair + PFK,3,0.967,0.0,0.96,0.969,True
+V1+V2,D1  PFK + G6PDH(NCU09111),2,0.967,0.0,0.96,0.969,True
+V1+V2,D2  fba-1 + G6PDH,2,1.0,0.97,0.96,0.969,False
+V1+V2,D2' fba-1 + fba-2 + G6PDH,3,0.967,0.0,0.0,0.0,True
+V1+V2,oxPPP via 6PGDH: PFK + NCU00837,2,0.967,0.914,1.0,1.0,False
+V1+V2,oxPPP via 6PGDH: PFK + NCU00837 + NCU03100,3,0.967,0.0,0.96,0.969,True
+V1+V2,D2 via 6PGDH: fba-1 + NCU00837,2,1.0,1.0,1.0,1.0,False
+V1+V2,D2 via 6PGDH: fba-1 + fba-2 + NCU00837 + NCU03100,4,0.967,0.0,0.0,0.0,True
+V1+V2,6PGL isozyme pair + PFK,3,0.967,0.0,0.96,0.969,True

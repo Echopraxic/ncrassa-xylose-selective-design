@@ -1,0 +1,13 @@
+# Analysis environment (Python 3.13, Windows 11). GLPK via swiglpk; no commercial solver needed.
+# Memote and FROG need separate pinned environments: see release/requirements_memote.txt and release/requirements_frog.txt (+ the local patch in release/reports/frog/PATCH_NOTE.txt).
+cobra==0.30.0
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+optlang==1.8.3
+swiglpk==5.0.13
+python-libsbml==5.21.1
+matplotlib==3.10.8
+networkx==3.5
+seaborn==0.13.2
+tqdm==4.67.1

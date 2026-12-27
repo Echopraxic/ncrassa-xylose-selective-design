@@ -1,0 +1,45 @@
+{
+  "source": "external_data/wu2020_csv/pnas.1915611117.sd01__Dataset_2_Normalized_counts.csv.csv",
+  "n_genes_in_dataset": 9729,
+  "n_model_genes": 837,
+  "classes": {
+    "aldolase": {
+      "n_hits": 2,
+      "n_in_model": 2,
+      "n_absent_from_model": 0,
+      "in_model_genes": [
+        "NCU04401",
+        "NCU07807"
+      ],
+      "absent_from_model": []
+    },
+    "pfk": {
+      "n_hits": 1,
+      "n_in_model": 1,
+      "n_absent_from_model": 0,
+      "in_model_genes": [
+        "NCU00629"
+      ],
+      "absent_from_model": []
+    },
+    "g6pdh": {
+      "n_hits": 1,
+      "n_in_model": 1,
+      "n_absent_from_model": 0,
+      "in_model_genes": [
+        "NCU09111"
+      ],
+      "absent_from_model": []
+    },
+    "phosphoketolase": {
+      "n_hits": 2,
+      "n_in_model": 2,
+      "n_absent_from_model": 0,
+      "in_model_genes": [
+        "NCU05151",
+        "NCU06123"
+      ],
+      "absent_from_model": []
+    }
+  }
+}

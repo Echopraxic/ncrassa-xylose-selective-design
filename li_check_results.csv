@@ -1,0 +1,17 @@
+gene,name,carbon,observed,li_wording,in_model,pred_rel,pred_class,match,within_one_class
+NCU11353,xyk-1 (xylulokinase),xylose,severe,severely reduced,True,0.0,severe,True,True
+NCU08384,xr (xylose reductase),xylose,severe,severely reduced,True,0.0,severe,True,True
+NCU00891,xyd-1 (xylitol DH),xylose,abolished,almost abolished,True,0.0,severe,True,True
+NCU01905,sodh-1,xylose,none,not affected,True,1.0,none,True,True
+NCU00891,xyd-1,galactose,severe,strong reduction,True,1.0,none,False,False
+NCU00643,ard-1,galactose,severe,strong reduction,True,1.0,none,False,False
+NCU08384,xr,galactose,reduced,reduced,True,1.0,none,False,False
+NCU08516,aep-1,galactose,minor,minor defect,True,1.0,none,False,True
+NCU04460,gpu-1,galactose,minor,minor defect,True,0.0,severe,False,False
+NCU01905,sodh-1,galactose,none,not reduced (improved),True,1.0,none,True,True
+NCU04442,aep-3,galactose,reduced,tested; Leloir block 'not complete arrest',True,1.0,none,False,False
+NCU02542,emp-1 (hexokinase),mannose,none,no reduced growth,True,,not scorable (no uptake route),,
+NCU11353,xyk-1,arabinose,severe,significantly reduced,True,,not scorable (no uptake route),,
+NCU08384,xr,arabinose,severe,significantly reduced,True,,not scorable (no uptake route),,
+NCU00643,ard-1,arabinose,severe,significantly reduced,True,,not scorable (no uptake route),,
+NCU00891,xyd-1,arabinose,none,not affected,True,,not scorable (no uptake route),,

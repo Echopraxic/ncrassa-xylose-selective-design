@@ -1,0 +1,16 @@
+gene,role,used_in,knockout_status,call_confidence,fgsc_ids
+NCU00629,PFK,D1,NO RECORD (no strain listed),,
+NCU09111,G6PDH (single gene),"D1, D2'",homokaryon_available,inferred_from_available_record,22125
+NCU07807,fba-1 aldolase,D2',homokaryon_available,inferred_from_available_record,23880
+NCU04401,fba-2 aldolase,D2',homokaryon_available,explicit,11450;11451
+NCU07483,frost (model G6PDH complex),(avoid),heterokaryon_only,explicit,21262
+NCU03100,6PGDH,(avoid),heterokaryon_only,explicit,16484
+NCU00837,6PGDH,(avoid),NO RECORD (no strain listed),,
+NCU00087,6PGL,3-gene alt,heterokaryon_only,explicit,15794
+NCU07143,6PGL,3-gene alt,NO RECORD (no strain listed),,
+NCU00519,RPE,(avoid),heterokaryon_only,explicit,16111
+NCU07550,TPI cytosolic,TPI triples,homokaryon_available,explicit,14485
+NCU10106,TPI mito,TPI triples,homokaryon_available,explicit,21535;21536
+NCU08384,xylose reductase,xylose path (kept),homokaryon_available,explicit,20307
+NCU00891,xyd-1,xylose path (kept),homokaryon_available,explicit,16529
+NCU11353,xylulokinase,xylose path (kept),homokaryon_available,explicit,23594;23595

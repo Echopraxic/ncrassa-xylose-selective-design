@@ -1,0 +1,126 @@
+{
+  "alphas": [
+    0.5,
+    0.525,
+    0.55,
+    0.575,
+    0.6,
+    0.625,
+    0.65,
+    0.675,
+    0.7,
+    0.725,
+    0.75,
+    0.775,
+    0.8,
+    0.825,
+    0.85,
+    0.875,
+    0.9,
+    0.925,
+    0.95,
+    0.975,
+    1.0
+  ],
+  "taus": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0
+  ],
+  "alpha_measured_band": [
+    0.757,
+    1.0
+  ],
+  "alpha_median": 0.9715,
+  "stall_threshold_xyl_pct": 10.0,
+  "strains": {
+    "WT": {
+      "n_grid": 147,
+      "n_stalled": 0,
+      "frac_stalled": 0.0,
+      "lowest_alpha_that_stalls_at_any_tau": null,
+      "highest_alpha_that_never_stalls": 1.0,
+      "stall_boundary_alpha_by_tau": {
+        "0.0": null,
+        "1.0": null,
+        "2.0": null,
+        "3.0": null,
+        "4.0": null,
+        "5.0": null,
+        "6.0": null
+      },
+      "within_measured_band": {
+        "n": 70,
+        "n_stalled": 0,
+        "frac_stalled": 0.0,
+        "t_xyl90_min": 6.25,
+        "t_xyl90_max": 13.25
+      },
+      "delta_cre1": {
+        "t_xyl90": 4.25,
+        "xyl_pct": 100.0,
+        "biomass": 4.248663129123867
+      }
+    },
+    "D1": {
+      "n_grid": 147,
+      "n_stalled": 14,
+      "frac_stalled": 0.0952,
+      "lowest_alpha_that_stalls_at_any_tau": 0.975,
+      "highest_alpha_that_never_stalls": 0.95,
+      "stall_boundary_alpha_by_tau": {
+        "0.0": 0.975,
+        "1.0": 0.975,
+        "2.0": 0.975,
+        "3.0": 0.975,
+        "4.0": 0.975,
+        "5.0": 0.975,
+        "6.0": 0.975
+      },
+      "within_measured_band": {
+        "n": 70,
+        "n_stalled": 14,
+        "frac_stalled": 0.2,
+        "t_xyl90_min": 29.0,
+        "t_xyl90_max": 91.75
+      },
+      "delta_cre1": {
+        "t_xyl90": 6.75,
+        "xyl_pct": 100.0,
+        "biomass": 2.708021789320551
+      }
+    },
+    "D2prime": {
+      "n_grid": 147,
+      "n_stalled": 14,
+      "frac_stalled": 0.0952,
+      "lowest_alpha_that_stalls_at_any_tau": 0.975,
+      "highest_alpha_that_never_stalls": 0.95,
+      "stall_boundary_alpha_by_tau": {
+        "0.0": 0.975,
+        "1.0": 0.975,
+        "2.0": 0.975,
+        "3.0": 0.975,
+        "4.0": 0.975,
+        "5.0": 0.975,
+        "6.0": 0.975
+      },
+      "within_measured_band": {
+        "n": 70,
+        "n_stalled": 14,
+        "frac_stalled": 0.2,
+        "t_xyl90_min": 29.0,
+        "t_xyl90_max": 91.75
+      },
+      "delta_cre1": {
+        "t_xyl90": 6.75,
+        "xyl_pct": 100.0,
+        "biomass": 2.708021789320556
+      }
+    }
+  }
+}

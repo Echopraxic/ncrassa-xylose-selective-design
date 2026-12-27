@@ -1,0 +1,6 @@
+2026-12-02 20:24:40,853 simulations: 444 on 7 workers
+2026-12-02 21:04:47,507 swept in 40.1 min
+2026-12-02 21:04:47,524 WT: 0/147 grid points stall; in measured band 0/70 stall; dcre-1 t_xyl90=4.25
+2026-12-02 21:04:47,524 D1: 14/147 grid points stall; in measured band 14/70 stall; dcre-1 t_xyl90=6.75
+2026-12-02 21:04:47,525 D2prime: 14/147 grid points stall; in measured band 14/70 stall; dcre-1 t_xyl90=6.75
+2026-12-02 21:04:47,525 DONE 40.1 min

@@ -1,0 +1,13 @@
+gene,role,in_collection,obs_growth_mm_day,pred_rel_stock_medium
+NCU00629.5,PFK (6-phosphofructokinase),False,,0.912
+NCU07807.5,aldolase (FBA),False,,0.912
+NCU09111.5,G6PDH subunit (model),False,,0.97
+NCU07483.5,G6PDH subunit (model),False,,0.97
+G2T-7,G6PDH subunit (model),False,,0.97
+G2T-8,G6PDH subunit (model),False,,0.97
+NCU00837.5,oxPPP step (RXN-3341/9952),False,,0.97
+NCU03100.5,oxPPP step (RXN-3341/9952),False,,0.97
+NCU03922.5,HMG-CoA synthase (artifact),False,,1.0
+NCU01830.5,HPPD (artifact),True,72.5,1.0
+NCU05499.5,HGD (artifact),False,,1.0
+NCU05537.5,FAH (artifact),False,,1.0

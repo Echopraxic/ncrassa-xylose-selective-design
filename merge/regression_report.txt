@@ -1,0 +1,33 @@
+=== 1. Growth (h-1) on carbon-normalised single-carbon conditions: WT, original vs merged ===
+conditions supporting growth: original 21; core 21; full 21
+conditions whose WT growth differs from original in CORE: none
+conditions whose WT growth differs from original in FULL: none
+
+=== 2. Single-gene essentiality on the stock medium (growth < 5% of WT = essential) vs knockout recovery (Ahn 2026) ===
+original: WT 0.3047 h-1 | essential genes 129 of 837
+core: WT 0.3047 h-1 | essential genes 129 of 834
+full: WT 0.3047 h-1 | essential genes 129 of 844
+  original  vs recovery: TP 68 FP 33 FN 163 TN 465 | sensitivity 0.294 specificity 0.934 (n=729)
+  core      vs recovery: TP 68 FP 32 FN 160 TN 459 | sensitivity 0.298 specificity 0.935 (n=719)
+  full      vs recovery: TP 68 FP 32 FN 161 TN 467 | sensitivity 0.297 specificity 0.936 (n=728)
+CORE: genes whose essential/non-essential call changed vs original: 0  []
+FULL: genes whose essential/non-essential call changed vs original: 0  []
+
+=== 3. Designs (relative growth on xylose / worst sugar / mean amino acid / mean organic) ===
+D1  PFK + G6PDH
+   original  xylose 0.967 | worst sugar 0.000 | aa 0.960 | organic 0.969
+   core      xylose 0.967 | worst sugar 0.000 | aa 0.960 | organic 0.969
+   full      xylose 0.967 | worst sugar 0.000 | aa 0.960 | organic 0.969
+D2  fba-1 + G6PDH
+   original  xylose 0.967 | worst sugar 0.000 | aa 0.000 | organic -0.000
+   core      xylose 1.000 | worst sugar 0.970 | aa 0.960 | organic 0.969
+   full      xylose 1.000 | worst sugar 0.970 | aa 0.960 | organic 0.969
+D2' fba-1 + fba-2 + G6PDH
+   original  xylose 0.967 | worst sugar 0.000 | aa 0.000 | organic -0.000
+   core      xylose 0.967 | worst sugar 0.000 | aa -0.000 | organic -0.000
+   full      xylose 0.967 | worst sugar 0.000 | aa 0.000 | organic -0.000
+
+=== 4. Galactose: Leloir block (gpu-1 NCU04460) relative to WT galactose growth ===
+   original  0.000
+   core      0.000
+   full      1.000

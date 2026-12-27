@@ -1,0 +1,100 @@
+=== 1. LEAKY KNOCKOUTS: residual activity (fraction of WT flux) of BOTH deleted steps ===
+
+D1 PFK+G6PDH  (reactions: GLU6PDEHYDROG-RXN-L2R, _6PFRUCTPHOS-RXN-L2R)
+ residual  xylose  sugar_max  aa_mean  organic_mean
+     0.00   0.967      0.000    0.960         0.969
+     0.01   0.967      0.001    0.962         0.970
+     0.05   0.969      0.042    0.967         0.974
+     0.10   0.972      0.094    0.974         0.978
+     0.25   0.979      0.247    0.990         0.986
+     0.50   0.991      0.503    0.999         0.995
+
+D2 aldolase+NCU00837.5  (reactions: F16ALDOLASE-RXN-L2R, F16ALDOLASE-RXN-R2L, RXN-3341-L2R, RXN-8631-L2R, RXN-8631-R2L, RXN-9952-L2R)
+ residual  xylose  sugar_max  aa_mean  organic_mean
+     0.00   0.967      0.000   -0.000        -0.000
+     0.01   0.967      0.014    0.143         0.116
+     0.05   0.969      0.109    0.701         0.476
+     0.10   0.972      0.227    0.969         0.784
+     0.25   0.979      0.581    1.000         1.000
+     0.50   0.991      0.965    1.000         1.000
+
+=== 2. ATP-MAINTENANCE (NGAM) SWEEP: xylose growth (h-1) | worst sugar rel to WT-at-same-NGAM ===
+ NGAM_x  WT_xylose  D1_xylose_rel  D1_sugar_max  D2_xylose_rel  D2_sugar_max
+      0      0.860          0.968           0.0          0.968           0.0
+      1      0.854          0.967           0.0          0.967           0.0
+      2      0.848          0.966           0.0          0.966           0.0
+      5      0.829          0.964           0.0          0.964           0.0
+     10      0.798          0.961           0.0          0.961           0.0
+
+=== 3. LINEAR MOMA (distance-from-WT objective) on xylose ===
+D1 PFK+G6PDH: MOMA growth 0.706 h-1 (rel 0.827) | FBA 0.826
+D2 aldolase+NCU00837.5: MOMA growth 0.657 h-1 (rel 0.769) | FBA 0.826
+
+=== 4. FVA (90% of optimum) on KO strain growing on xylose: standard vs loopless ===
+                              range_standard  range_loopless
+design reaction                                             
+D1     F16ALDOLASE-RXN-L2R           1000.00            0.00
+       F16ALDOLASE-RXN-R2L           1000.00            1.62
+       F16BDEPHOS-RXN-L2R               1.62            1.62
+       GLU6PDEHYDROG-RXN-L2R            0.00            0.00
+       PGLUCISOM-RXN-L2R              999.44            0.00
+       PGLUCISOM-RXN-R2L              999.44          999.44
+       RIB5PISOM-RXN-R2L                3.47            3.47
+       RIBULP3EPIM-RXN-L2R            999.56            0.00
+       RIBULP3EPIM-RXN-R2L            999.56            3.47
+       TRANSALDOL-RXN-L2R               0.87            0.87
+       XYLULOKIN-RXN-L2R                0.99            0.99
+       _1TRANSKETO-RXN-L2R           1000.00            0.00
+       _1TRANSKETO-RXN-R2L           1000.00            0.87
+       _2TRANSKETO-RXN-L2R           1000.00            0.40
+       _2TRANSKETO-RXN-R2L           1000.00            0.00
+       _6PFRUCTPHOS-RXN-L2R             0.00            0.00
+D2     F16ALDOLASE-RXN-L2R              0.00            0.00
+       F16ALDOLASE-RXN-R2L              0.00            0.00
+       F16BDEPHOS-RXN-L2R              23.81           23.81
+       GLU6PDEHYDROG-RXN-L2R            0.00            0.00
+       PGLUCISOM-RXN-L2R              999.44            0.00
+       PGLUCISOM-RXN-R2L              999.44          999.44
+       RIB5PISOM-RXN-R2L                2.88            2.88
+       RIBULP3EPIM-RXN-L2R            998.97            0.00
+       RIBULP3EPIM-RXN-R2L            998.97            2.88
+       TRANSALDOL-RXN-L2R               0.28            0.28
+       XYLULOKIN-RXN-L2R                0.99            0.99
+       _1TRANSKETO-RXN-L2R            999.41            0.00
+       _1TRANSKETO-RXN-R2L            999.41            0.28
+       _2TRANSKETO-RXN-L2R            999.91            0.32
+       _2TRANSKETO-RXN-R2L            999.91            0.00
+       _6PFRUCTPHOS-RXN-L2R            23.81           23.81
+
+=== 5. MIXED-SUGAR LEAK: KO strain, xylose 10 + one sugar (50 mmol C eq.) vs xylose alone ===
+design         sugar  xylose_alone   mix  bonus_rel
+    D1 alpha-glucose         0.826 0.988      0.196
+    D1  beta-glucose         0.826 0.988      0.196
+    D1      fructose         0.826 0.990      0.198
+    D1     galactose         0.826 0.988      0.196
+    D1       sucrose         0.826 0.990      0.198
+    D1       maltose         0.826 0.988      0.196
+    D1       lactose         0.826 0.988      0.196
+    D2 alpha-glucose         0.826 0.988      0.196
+    D2  beta-glucose         0.826 0.988      0.196
+    D2      fructose         0.826 0.990      0.198
+    D2     galactose         0.826 0.988      0.196
+    D2       sucrose         0.826 0.990      0.198
+    D2       maltose         0.826 0.988      0.196
+    D2       lactose         0.826 0.988      0.196
+
+D1 + xylose + glucose: largest flux changes vs xylose alone (pFBA):
+     +14.342  TRANS-RXN2T-225-L2R[CCO-MIT]
+     +14.342  TRANS-RXN2T-157-L2R[CCO-MIT]
+     +12.456  ATPSYN-RXN-L2R[CCO-MIT]
+      +9.670  RXN2T-69-R2L[CCO-MIT]
+      +9.368  HCO3-TRANS-RXN-R2L
+      +9.368  RXN2T-69-L2R[CCO-EXTRACELLULAR]
+      +8.631  RXN0-5224-L2R[CCO-MIT]
+      +6.632  TRANS-RXN2T-218-L2R[CCO-MIT]
+      +6.093  _1.10.2.2-RXN-L2R[CCO-MIT]
+      +5.580  TRANS-RXN2T-232-R2L[CCO-EXTRACELLULAR]
+      +5.580  CARBON-DIOXIDE-TRANS-RXN-L2R
+      +5.579  TRANS-RXN2T-232-R2L[CCO-MIT]
+      +5.214  NADH-DEHYDROG-A-RXN-NADH/UBIQUINONE-9/PROTON//NAD/CPD-9957/PROTON.46.-
+      +4.683  RXN2T-120-L2R

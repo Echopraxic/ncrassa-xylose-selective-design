@@ -1,0 +1,9 @@
+2026-11-21 14:18:13,789 '' is not a valid SBML 'SId'.
+2026-11-21 14:18:16,224 All genes (no keyword pool): 835
+2026-11-21 14:18:29,851 xylose-viable single deletions: 647 / 835
+2026-11-21 14:18:29,889 Pairs: 208981 -> computing blocked sets ...
+2026-11-21 14:19:21,961 Unique blocked-reaction sets: 31695 (6.6x dedupe)  [1.2 min]
+2026-11-21 14:22:32,990 Unique sets passing the criterion: 10  [4.3 min]
+2026-11-21 14:22:33,014 Gene pairs passing: 15
+2026-11-21 14:22:48,519 Design families (distinct minimal reaction-level cuts): 10
+2026-11-21 14:22:48,519 DONE 4.6 min

@@ -1,0 +1,70 @@
+{
+ "mode": "gene",
+ "targets": [
+  "sugar:alpha-glucose",
+  "sugar:beta-glucose",
+  "sugar:fructose",
+  "sugar:galactose",
+  "sugar:sucrose",
+  "sugar:maltose",
+  "sugar:lactose"
+ ],
+ "candidates_genes": 696,
+ "candidates_pseudo": 0,
+ "iterations": 92,
+ "infeasible_targets": [],
+ "solutions": [
+  {
+   "size": 2,
+   "cuts": [
+    "NCU00629.5",
+    "NCU09111.5"
+   ],
+   "xylose_rel": 0.9669748585452757,
+   "sugar_rel": {
+    "sugar:alpha-glucose": 0.0,
+    "sugar:beta-glucose": 0.0,
+    "sugar:fructose": 0.0,
+    "sugar:galactose": 0.0,
+    "sugar:sucrose": 0.0,
+    "sugar:maltose": 0.0,
+    "sugar:lactose": 0.0
+   }
+  },
+  {
+   "size": 2,
+   "cuts": [
+    "NCU00837.5",
+    "NCU07807.5"
+   ],
+   "xylose_rel": 0.966974858545287,
+   "sugar_rel": {
+    "sugar:alpha-glucose": 0.0,
+    "sugar:beta-glucose": 0.0,
+    "sugar:fructose": 0.0,
+    "sugar:galactose": 0.0,
+    "sugar:sucrose": 0.0,
+    "sugar:maltose": 0.0,
+    "sugar:lactose": 0.0
+   }
+  },
+  {
+   "size": 2,
+   "cuts": [
+    "G2T-7",
+    "NCU07807.5"
+   ],
+   "xylose_rel": 0.9669748585452909,
+   "sugar_rel": {
+    "sugar:alpha-glucose": 0.0,
+    "sugar:beta-glucose": 0.0,
+    "sugar:fructose": 0.0,
+    "sugar:galactose": 0.0,
+    "sugar:sucrose": 0.0,
+    "sugar:maltose": 0.0,
+    "sugar:lactose": 0.0
+   }
+  }
+ ],
+ "minutes": 3.7684173703193666
+}

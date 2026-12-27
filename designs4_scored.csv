@@ -1,0 +1,4 @@
+label,genes,size,xylose_rel,aa_mean,organic_mean,family,sugar_at_5pct_resid,sugar_at_10pct_resid,sugar_at_25pct_resid,nonsugar_at_5pct_resid,tolerates_resid_up_to,glucose_capacity
+D1 (reference),NCU00629.5;NCU09111.5,2,,,,mechanistic,0.042,0.094,0.247,0.97,0.05,7.1
+D2' (reference),NCU04401.5;NCU07807.5;NCU09111.5,3,,,,mechanistic,0.042,0.094,0.247,0.59,0.05,7.1
+,NCU00446.5;NCU00580.5;NCU01378.5;NCU09111.5,4,0.999212666929781,-4.3573751969591005e-15,-2.4282030164934487e-15,mechanistic,0.97,0.972,0.979,0.968,0.0,200.0

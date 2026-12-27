@@ -1,0 +1,33 @@
+Pathways,enzyme,EC number,li_gene_id,sucrose,xylose,glycerol,max,annotation
+Glycolysis,Fructose-bisphosphate aldolase,4.1.2.13,NCU09470,0.8066666666666666,3.7733333333333334,7.166666666666667,19.34,hypothetical protein
+Glycolysis,Phosphoglycerate mutase,5.4.2.12,NCU11201,8.61,16.043333333333333,11.950000000000001,34.77,phosphoglycerate mutase
+Glycolysis,Phosphoglycerate mutase,5.4.2.12,NCU07258,10.746666666666664,18.813333333333333,26.926666666666666,106.11,phosphoglycerate mutase
+Glycolysis,Phosphoglycerate mutase,5.4.2.12,NCU05116,33.12,25.663333333333338,30.636666666666667,43.4,phosphoglycerate mutase
+Glycolysis,Phosphoglycerate mutase,5.4.2.12,NCU09489,44.056666666666665,4.57,7.916666666666667,47.23,phosphoglycerate mutase
+Pentose phosphate pathway,6-phosphogluconate dehydrogenase,1.1.1.44,NCU07422,14.729999999999999,12.186666666666667,9.226666666666667,23.11,hypothetical protein
+Pentose phosphate pathway,Ribose 5-phosphate isomerase,5.3.1.6,NCU10107,0.03,100.91333333333334,30.713333333333335,1081.17,ribose 5-phosphate isomerase
+Pentose phosphate pathway,Ribulokinase,2.7.1.47,NCU01701,27.736666666666668,79.06,56.53333333333333,199.81,ribitol kinase
+Pentose catabolic pathway,D-xylose reductase,1.1.1.21,NCU01906,6.123333333333334,159.77666666666667,56.129999999999995,1277.73,GCY protein (GaaD)
+Pentose catabolic pathway,L-xylulose reductases,1.1.1.10,NCU08943,13.61,148.37666666666667,37.263333333333335,1175.68,3-oxoacyl-(acyl-carrier-protein) reductase
+Pentose catabolic pathway,L-xylulose reductases,1.1.1.10,NCU03803,26.49,287.91333333333336,162.48333333333335,515.64,sorbitol utilization protein SOU2
+Mannose metabolism,Phosphomannomutase,5.4.2.8,NCU02829,99.40666666666668,118.20333333333333,109.99333333333334,166.85,phosphomannomutase
+Mannose metabolism,Guanylyltransferase,2.7.7.13,NCU05937,52.98333333333333,54.596666666666664,62.826666666666675,93.94,GDP-mannose pyrophosphorylase
+Mannose metabolism,Guanylyltransferase,2.7.7.13,NCU06003,219.14666666666668,134.69,187.02666666666664,435.21,mannose-1-phosphate guanyltransferase
+Mannose metabolism,Guanylyltransferase,2.7.7.13,NCU02414,59.34666666666667,46.29666666666666,31.59,63.97,translation initiation factor eif-2b epsilon subunit
+Leloir,Galactose mutarotase (aldose 1-epimerase),5.1.3.3,NCU06156,2.7033333333333336,27.903333333333336,30.916666666666668,153.24,hypothetical protein
+Leloir,UDP-galactose 4-epimerase,5.1.3.2,NCU11417,0.25333333333333335,43.836666666666666,56.11000000000001,1470.05,nucleoside-diphosphate-sugar epimerase
+Glycerol,Glycerol 1-phosphatase,3.1.3.21,NCU03068,31.823333333333334,30.69666666666667,30.810000000000002,168.36,glycerol-3-phosphate phosphatase 1
+D-gluconic acid,glucose oxidase,1.1.3.4,NCU09798,15.556666666666667,2.83,2.103333333333333,232.9,aryl-alcohol dehydrogenase
+D-gluconic acid,"D-glucono-1,5-lactone lactonodehydrolase or gluconolactonase",3.1.1.17,NCU00326,37.696666666666665,61.413333333333334,53.0,231.69,calcium homeostasis protein Regucalcin
+D-gluconic acid,Gluconate kinase,2.7.1.12,NCU07626,0.48666666666666664,10.753333333333336,7.636666666666667,52.28,thermoresistant gluconokinase
+TCA,Pyruvate dehydrogenase complex,1.8.1.4/1.2.4.1/2.3.1.12,NCU00050,102.99666666666667,28.183333333333334,27.403333333333332,107.46,pyruvate dehydrogenase X component
+TCA,Isocitrate dehydrogenase,1.1.1.42/1.1.1.41,NCU03857,112.83666666666666,140.0666666666667,141.42333333333332,360.51,hypothetical protein
+TCA,2-oxoglutarate dehydrogenase complex,1.2.4.2/2.3.1.61/1.8.1.4 (1.2.1.105),NCU08917,0.0,0.0,0.08333333333333333,0.5,hypothetical protein
+TCA,2-oxoglutarate dehydrogenase complex,1.2.4.2/2.3.1.61/1.8.1.4 (1.2.1.105),NCU01665,22.206666666666667,22.71666666666667,25.296666666666667,56.46,KH domain-containing protein
+TCA,Succinate dehydrogenase,1.3.5.1,NCU04649,11.853333333333333,3.766666666666667,3.063333333333333,20.15,dehydrase
+TCA,Succinate dehydrogenase,1.3.5.1,NCU02580,120.76,735.2033333333334,715.4133333333333,2674.88,fumarate reductase Osm1
+TCA,Succinate dehydrogenase,1.3.5.1,NCU06042,60.28666666666667,16.76666666666667,28.343333333333334,434.64,FAD dependent oxidoreductase
+TCA,Succinate dehydrogenase,1.3.5.1,NCU08124,2.763333333333333,23.786666666666672,33.74333333333333,136.65,3-ketosteroid-delta-1-dehydrogenase
+TCA,Malate dehydrogenase,1.1.1.37,NCU05586,7.530000000000001,32.876666666666665,51.446666666666665,170.53,malate/L-lactate dehydrogenase
+TCA,Acetyl-CoA synthetase,6.2.1.1,NCU07231,4.17,7.579999999999998,7.75,22.13,hypothetical protein
+Glyoxylate cycle,Isocitrate lyase,4.1.3.1,NCU02481,24.996666666666666,38.24333333333333,46.56,298.13,mitochondrial 2-methylisocitrate lyase

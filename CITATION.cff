@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+title: "ncrassa-xylose-selective-design: code and results for degeneracy-aware cut-set analysis of xylose-selective strain design in Neurospora crassa"
+type: software
+authors:
+  - family-names: "Mckenna"
+    given-names: "Michael"
+    orcid: "https://orcid.org/0009-0005-2373-4263"
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/Echopraxic/ncrassa-xylose-selective-design"
+keywords:
+  - Neurospora crassa
+  - genome-scale metabolic model
+  - constraint-based modelling
+  - strain design
+  - carbon catabolite repression
+abstract: "Code, processed results and curated model variants for a computational strain-design study of xylose-selective Neurospora crassa. Code is under the PolyForm Noncommercial License 1.0.0, data under CC BY-NC 4.0, and SBML model files under CC0 1.0. See LICENSING.md."

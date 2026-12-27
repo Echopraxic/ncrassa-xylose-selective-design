@@ -1,0 +1,293 @@
+model,kind,genes,xylose,worst_sugar,aa,organic,cls
+v0.1,triple,NCU00585;NCU03100;NCU06402,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU07483;NCU01427;NCU06207,,,,,gene absent
+v0.1,triple,NCU09111;NCU01427;NCU02693,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,NCU00585;NCU00837;NCU01333,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,G2T-8;NCU00585;NCU04156,,,,,gene absent
+v0.1,triple,NCU09111;NCU01333;NCU01427,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,G2T-7;NCU01427;NCU03006,,,,,gene absent
+v0.1,triple,G2T-7;NCU00585;NCU02693,,,,,gene absent
+v0.1,triple,G2T-8;NCU01427;NCU05991,,,,,gene absent
+v0.1,triple,NCU03100;NCU01333;NCU01427,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,NCU07483;NCU01427;NCU06402,,,,,gene absent
+v0.1,triple,NCU07483;NCU01427;NCU04156,,,,,gene absent
+v0.1,triple,NCU03100;NCU01427;NCU06402,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU00585;NCU08762,,,,,gene absent
+v0.1,triple,NCU09111;NCU01427;NCU06207,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU00585;NCU00837;NCU06402,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU07483;NCU01333;NCU01427,,,,,gene absent
+v0.1,triple,NCU00837;NCU01427;NCU06207,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,G2T-7;NCU01427;NCU05991,,,,,gene absent
+v0.1,triple,NCU07483;NCU00585;NCU06207,,,,,gene absent
+v0.1,triple,G2T-8;NCU01427;NCU03006,,,,,gene absent
+v0.1,triple,NCU00585;NCU00837;NCU05991,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,G2T-7;NCU01427;NCU06402,,,,,gene absent
+v0.1,triple,NCU07483;NCU01427;NCU05991,,,,,gene absent
+v0.1,triple,NCU00585;NCU03100;NCU03006,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU00585;NCU03100;NCU06207,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU01427;NCU04156,,,,,gene absent
+v0.1,triple,NCU00837;NCU01427;NCU05991,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,G2T-7;NCU00585;NCU06402,,,,,gene absent
+v0.1,triple,NCU07483;NCU00585;NCU01333,,,,,gene absent
+v0.1,triple,NCU09111;NCU00585;NCU08762,1.0,-0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU09111;NCU01427;NCU06402,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU00585;NCU05991,,,,,gene absent
+v0.1,triple,NCU03100;NCU01427;NCU05991,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU01427;NCU02693,,,,,gene absent
+v0.1,triple,NCU09111;NCU01427;NCU05991,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU00585;NCU03100;NCU01333,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU09111;NCU00585;NCU01333,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-7;NCU00585;NCU06207,,,,,gene absent
+v0.1,triple,NCU00837;NCU01427;NCU03006,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU03100;NCU01427;NCU02693,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU03100;NCU01427;NCU03006,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU03100;NCU01427;NCU06207,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,G2T-7;NCU00585;NCU03006,,,,,gene absent
+v0.1,triple,G2T-7;NCU01427;NCU02693,,,,,gene absent
+v0.1,triple,G2T-8;NCU01427;NCU06402,,,,,gene absent
+v0.1,triple,NCU00585;NCU00837;NCU02693,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,G2T-7;NCU00585;NCU04156,,,,,gene absent
+v0.1,triple,G2T-8;NCU00585;NCU06207,,,,,gene absent
+v0.1,triple,G2T-7;NCU01427;NCU08762,,,,,gene absent
+v0.1,triple,G2T-8;NCU01427;NCU06207,,,,,gene absent
+v0.1,triple,NCU09111;NCU00585;NCU06402,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,G2T-8;NCU00585;NCU02693,,,,,gene absent
+v0.1,triple,NCU00585;NCU00837;NCU04156,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU00837;NCU01427;NCU04156,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU03100;NCU01427;NCU08762,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU00837;NCU01427;NCU02693,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU01427;NCU08762,,,,,gene absent
+v0.1,triple,NCU09111;NCU01427;NCU04156,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,NCU07483;NCU01427;NCU03006,,,,,gene absent
+v0.1,triple,NCU00585;NCU03100;NCU08762,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU07483;NCU00585;NCU04156,,,,,gene absent
+v0.1,triple,NCU00585;NCU03100;NCU02693,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU00585;NCU03006,,,,,gene absent
+v0.1,triple,G2T-7;NCU01333;NCU01427,,,,,gene absent
+v0.1,triple,G2T-8;NCU00585;NCU01333,,,,,gene absent
+v0.1,triple,G2T-8;NCU00585;NCU06402,,,,,gene absent
+v0.1,triple,G2T-7;NCU00585;NCU08762,,,,,gene absent
+v0.1,triple,G2T-7;NCU01427;NCU06207,,,,,gene absent
+v0.1,triple,NCU09111;NCU00585;NCU04156,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU07483;NCU01427;NCU02693,,,,,gene absent
+v0.1,triple,NCU00837;NCU01427;NCU08762,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-7;NCU00585;NCU05991,,,,,gene absent
+v0.1,triple,NCU00585;NCU03100;NCU05991,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,G2T-7;NCU01427;NCU04156,,,,,gene absent
+v0.1,triple,NCU09111;NCU00585;NCU06207,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU09111;NCU01427;NCU08762,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,NCU09111;NCU00585;NCU03006,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU00837;NCU01427;NCU06402,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU00585;NCU00837;NCU08762,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU00585;NCU00837;NCU03006,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU09111;NCU00585;NCU02693,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU07483;NCU00585;NCU08762,,,,,gene absent
+v0.1,triple,NCU09111;NCU00585;NCU05991,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,NCU03100;NCU01427;NCU04156,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,triple,NCU07483;NCU00585;NCU03006,,,,,gene absent
+v0.1,triple,NCU09111;NCU01427;NCU03006,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU01333;NCU01427,,,,,gene absent
+v0.1,triple,NCU07483;NCU01427;NCU08762,,,,,gene absent
+v0.1,triple,NCU00837;NCU01333;NCU01427,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,triple,G2T-7;NCU00585;NCU01333,,,,,gene absent
+v0.1,triple,NCU00585;NCU00837;NCU06207,1.0,0.0,0.0,0.0,xylose-only
+v0.1,triple,NCU00585;NCU03100;NCU04156,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,triple,NCU07483;NCU00585;NCU05991,,,,,gene absent
+v0.1,triple,NCU07483;NCU00585;NCU06402,,,,,gene absent
+v0.1,triple,NCU07483;NCU00585;NCU02693,,,,,gene absent
+v0.1,triple,NCU03100;NCU07550;NCU10106,0.968,0.0,0.0,-0.0,xylose-only
+v0.1,triple,NCU07483;NCU07550;NCU10106,,,,,gene absent
+v0.1,triple,NCU09111;NCU07550;NCU10106,0.968,0.0,0.0,0.0,xylose-only
+v0.1,triple,G2T-8;NCU07550;NCU10106,,,,,gene absent
+v0.1,triple,NCU00837;NCU07550;NCU10106,0.968,0.0,-0.0,0.0,xylose-only
+v0.1,triple,G2T-7;NCU07550;NCU10106,,,,,gene absent
+v0.1,triple,NCU00087;NCU07143;NCU07807,1.0,0.97,0.96,0.969,no-selectivity
+v0.1,triple,NCU00087;NCU00629;NCU07143,0.967,0.0,0.96,0.969,sugar-null
+v0.1,triple,NCU00519;NCU05752;NCU07807,0.962,0.998,0.995,0.996,no-selectivity
+v0.1,triple,NCU00519;NCU00629;NCU03347,0.954,0.0,0.995,0.996,sugar-null
+v0.1,triple,NCU00519;NCU00629;NCU05752,0.954,0.0,0.995,0.996,sugar-null
+v0.1,triple,NCU00519;NCU03347;NCU07807,0.962,0.998,0.995,0.996,no-selectivity
+v0.1,pair,NCU03100;NCU07807,1.0,0.97,0.96,0.969,no-selectivity
+v0.1,pair,NCU03100;NCU03922,1.0,0.0,0.0,0.0,xylose-only
+v0.1,pair,NCU03100;NCU05499,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,pair,NCU01830;NCU03100,1.0,0.0,0.0,0.0,xylose-only
+v0.1,pair,NCU00629;NCU03100,0.967,0.0,0.96,0.969,sugar-null
+v0.1,pair,NCU03100;NCU05537,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,pair,NCU00837;NCU07807,1.0,0.97,0.96,0.969,no-selectivity
+v0.1,pair,NCU00837;NCU03922,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,pair,NCU00837;NCU05499,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,pair,NCU00837;NCU01830,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,pair,NCU00629;NCU00837,0.967,0.0,0.96,0.969,sugar-null
+v0.1,pair,NCU00837;NCU05537,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,pair,NCU07483;NCU07807,,,,,gene absent
+v0.1,D2,NCU07807;NCU09111,1.0,0.97,0.96,0.969,no-selectivity
+v0.1,pair,G2T-7;NCU07807,,,,,gene absent
+v0.1,pair,G2T-8;NCU07807,,,,,gene absent
+v0.1,pair,NCU03922;NCU07483,,,,,gene absent
+v0.1,pair,NCU05499;NCU07483,,,,,gene absent
+v0.1,pair,NCU01830;NCU07483,,,,,gene absent
+v0.1,pair,NCU00629;NCU07483,,,,,gene absent
+v0.1,pair,NCU05537;NCU07483,,,,,gene absent
+v0.1,pair,NCU03922;NCU09111,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,pair,NCU05499;NCU09111,1.0,0.0,-0.0,0.0,xylose-only
+v0.1,pair,NCU01830;NCU09111,1.0,0.0,0.0,-0.0,xylose-only
+v0.1,D1,NCU00629;NCU09111,0.967,0.0,0.96,0.969,sugar-null
+v0.1,pair,NCU05537;NCU09111,1.0,0.0,-0.0,-0.0,xylose-only
+v0.1,pair,G2T-7;NCU03922,,,,,gene absent
+v0.1,pair,G2T-7;NCU05499,,,,,gene absent
+v0.1,pair,G2T-7;NCU01830,,,,,gene absent
+v0.1,pair,G2T-7;NCU00629,,,,,gene absent
+v0.1,pair,G2T-7;NCU05537,,,,,gene absent
+v0.1,pair,G2T-8;NCU03922,,,,,gene absent
+v0.1,pair,G2T-8;NCU05499,,,,,gene absent
+v0.1,pair,G2T-8;NCU01830,,,,,gene absent
+v0.1,pair,G2T-8;NCU00629,,,,,gene absent
+v0.1,pair,G2T-8;NCU05537,,,,,gene absent
+v0.1,quad,NCU00446;NCU00580;NCU01378;NCU09111,0.999,0.0,0.0,0.0,xylose-only
+v0.1,D2prime,NCU07807;NCU04401;NCU09111,0.967,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU00585;NCU03100;NCU06402,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU07483;NCU01427;NCU06207,,,,,gene absent
+v0.2,triple,NCU09111;NCU01427;NCU02693,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU00585;NCU00837;NCU01333,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,G2T-8;NCU00585;NCU04156,,,,,gene absent
+v0.2,triple,NCU09111;NCU01333;NCU01427,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,G2T-7;NCU01427;NCU03006,,,,,gene absent
+v0.2,triple,G2T-7;NCU00585;NCU02693,,,,,gene absent
+v0.2,triple,G2T-8;NCU01427;NCU05991,,,,,gene absent
+v0.2,triple,NCU03100;NCU01333;NCU01427,1.0,0.0,0.0,0.0,xylose-only
+v0.2,triple,NCU07483;NCU01427;NCU06402,,,,,gene absent
+v0.2,triple,NCU07483;NCU01427;NCU04156,,,,,gene absent
+v0.2,triple,NCU03100;NCU01427;NCU06402,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,G2T-8;NCU00585;NCU08762,,,,,gene absent
+v0.2,triple,NCU09111;NCU01427;NCU06207,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU00585;NCU00837;NCU06402,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU07483;NCU01333;NCU01427,,,,,gene absent
+v0.2,triple,NCU00837;NCU01427;NCU06207,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,G2T-7;NCU01427;NCU05991,,,,,gene absent
+v0.2,triple,NCU07483;NCU00585;NCU06207,,,,,gene absent
+v0.2,triple,G2T-8;NCU01427;NCU03006,,,,,gene absent
+v0.2,triple,NCU00585;NCU00837;NCU05991,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,G2T-7;NCU01427;NCU06402,,,,,gene absent
+v0.2,triple,NCU07483;NCU01427;NCU05991,,,,,gene absent
+v0.2,triple,NCU00585;NCU03100;NCU03006,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU00585;NCU03100;NCU06207,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,G2T-8;NCU01427;NCU04156,,,,,gene absent
+v0.2,triple,NCU00837;NCU01427;NCU05991,1.0,0.0,0.0,0.0,xylose-only
+v0.2,triple,G2T-7;NCU00585;NCU06402,,,,,gene absent
+v0.2,triple,NCU07483;NCU00585;NCU01333,,,,,gene absent
+v0.2,triple,NCU09111;NCU00585;NCU08762,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU09111;NCU01427;NCU06402,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,G2T-8;NCU00585;NCU05991,,,,,gene absent
+v0.2,triple,NCU03100;NCU01427;NCU05991,1.0,0.0,0.0,0.0,xylose-only
+v0.2,triple,G2T-8;NCU01427;NCU02693,,,,,gene absent
+v0.2,triple,NCU09111;NCU01427;NCU05991,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU00585;NCU03100;NCU01333,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU09111;NCU00585;NCU01333,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,G2T-7;NCU00585;NCU06207,,,,,gene absent
+v0.2,triple,NCU00837;NCU01427;NCU03006,1.0,0.0,0.0,0.0,xylose-only
+v0.2,triple,NCU03100;NCU01427;NCU02693,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU03100;NCU01427;NCU03006,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU03100;NCU01427;NCU06207,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,G2T-7;NCU00585;NCU03006,,,,,gene absent
+v0.2,triple,G2T-7;NCU01427;NCU02693,,,,,gene absent
+v0.2,triple,G2T-8;NCU01427;NCU06402,,,,,gene absent
+v0.2,triple,NCU00585;NCU00837;NCU02693,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,G2T-7;NCU00585;NCU04156,,,,,gene absent
+v0.2,triple,G2T-8;NCU00585;NCU06207,,,,,gene absent
+v0.2,triple,G2T-7;NCU01427;NCU08762,,,,,gene absent
+v0.2,triple,G2T-8;NCU01427;NCU06207,,,,,gene absent
+v0.2,triple,NCU09111;NCU00585;NCU06402,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,G2T-8;NCU00585;NCU02693,,,,,gene absent
+v0.2,triple,NCU00585;NCU00837;NCU04156,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU00837;NCU01427;NCU04156,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU03100;NCU01427;NCU08762,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU00837;NCU01427;NCU02693,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,G2T-8;NCU01427;NCU08762,,,,,gene absent
+v0.2,triple,NCU09111;NCU01427;NCU04156,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU07483;NCU01427;NCU03006,,,,,gene absent
+v0.2,triple,NCU00585;NCU03100;NCU08762,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU07483;NCU00585;NCU04156,,,,,gene absent
+v0.2,triple,NCU00585;NCU03100;NCU02693,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,G2T-8;NCU00585;NCU03006,,,,,gene absent
+v0.2,triple,G2T-7;NCU01333;NCU01427,,,,,gene absent
+v0.2,triple,G2T-8;NCU00585;NCU01333,,,,,gene absent
+v0.2,triple,G2T-8;NCU00585;NCU06402,,,,,gene absent
+v0.2,triple,G2T-7;NCU00585;NCU08762,,,,,gene absent
+v0.2,triple,G2T-7;NCU01427;NCU06207,,,,,gene absent
+v0.2,triple,NCU09111;NCU00585;NCU04156,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU07483;NCU01427;NCU02693,,,,,gene absent
+v0.2,triple,NCU00837;NCU01427;NCU08762,1.0,0.0,0.0,0.0,xylose-only
+v0.2,triple,G2T-7;NCU00585;NCU05991,,,,,gene absent
+v0.2,triple,NCU00585;NCU03100;NCU05991,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,G2T-7;NCU01427;NCU04156,,,,,gene absent
+v0.2,triple,NCU09111;NCU00585;NCU06207,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU09111;NCU01427;NCU08762,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU09111;NCU00585;NCU03006,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU00837;NCU01427;NCU06402,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU00585;NCU00837;NCU08762,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU00585;NCU00837;NCU03006,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU09111;NCU00585;NCU02693,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,NCU07483;NCU00585;NCU08762,,,,,gene absent
+v0.2,triple,NCU09111;NCU00585;NCU05991,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU03100;NCU01427;NCU04156,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,NCU07483;NCU00585;NCU03006,,,,,gene absent
+v0.2,triple,NCU09111;NCU01427;NCU03006,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,triple,G2T-8;NCU01333;NCU01427,,,,,gene absent
+v0.2,triple,NCU07483;NCU01427;NCU08762,,,,,gene absent
+v0.2,triple,NCU00837;NCU01333;NCU01427,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,triple,G2T-7;NCU00585;NCU01333,,,,,gene absent
+v0.2,triple,NCU00585;NCU00837;NCU06207,1.0,0.0,0.0,0.0,xylose-only
+v0.2,triple,NCU00585;NCU03100;NCU04156,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU07483;NCU00585;NCU05991,,,,,gene absent
+v0.2,triple,NCU07483;NCU00585;NCU06402,,,,,gene absent
+v0.2,triple,NCU07483;NCU00585;NCU02693,,,,,gene absent
+v0.2,triple,NCU03100;NCU07550;NCU10106,0.967,0.0,-0.0,0.0,xylose-only
+v0.2,triple,NCU07483;NCU07550;NCU10106,,,,,gene absent
+v0.2,triple,NCU09111;NCU07550;NCU10106,0.967,0.0,0.0,0.0,xylose-only
+v0.2,triple,G2T-8;NCU07550;NCU10106,,,,,gene absent
+v0.2,triple,NCU00837;NCU07550;NCU10106,0.967,0.0,0.0,0.0,xylose-only
+v0.2,triple,G2T-7;NCU07550;NCU10106,,,,,gene absent
+v0.2,triple,NCU00087;NCU07143;NCU07807,1.0,0.969,0.959,0.968,no-selectivity
+v0.2,triple,NCU00087;NCU00629;NCU07143,0.966,0.0,0.959,0.968,sugar-null
+v0.2,triple,NCU00519;NCU05752;NCU07807,-0.0,0.0,-0.0,-0.0,none
+v0.2,triple,NCU00519;NCU00629;NCU03347,0.0,0.0,-0.0,0.0,none
+v0.2,triple,NCU00519;NCU00629;NCU05752,-0.0,0.0,-0.0,0.0,none
+v0.2,triple,NCU00519;NCU03347;NCU07807,0.0,0.0,-0.0,-0.0,none
+v0.2,pair,NCU03100;NCU07807,1.0,0.969,0.959,0.968,no-selectivity
+v0.2,pair,NCU03100;NCU03922,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,pair,NCU03100;NCU05499,1.0,0.0,0.0,0.0,xylose-only
+v0.2,pair,NCU01830;NCU03100,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,pair,NCU00629;NCU03100,0.966,0.0,0.959,0.968,sugar-null
+v0.2,pair,NCU03100;NCU05537,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,pair,NCU00837;NCU07807,1.0,0.969,0.959,0.968,no-selectivity
+v0.2,pair,NCU00837;NCU03922,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,pair,NCU00837;NCU05499,1.0,0.0,-0.0,0.0,xylose-only
+v0.2,pair,NCU00837;NCU01830,1.0,0.0,-0.0,-0.0,xylose-only
+v0.2,pair,NCU00629;NCU00837,0.966,0.0,0.959,0.968,sugar-null
+v0.2,pair,NCU00837;NCU05537,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,pair,NCU07483;NCU07807,,,,,gene absent
+v0.2,D2,NCU07807;NCU09111,1.0,0.969,0.959,0.968,no-selectivity
+v0.2,pair,G2T-7;NCU07807,,,,,gene absent
+v0.2,pair,G2T-8;NCU07807,,,,,gene absent
+v0.2,pair,NCU03922;NCU07483,,,,,gene absent
+v0.2,pair,NCU05499;NCU07483,,,,,gene absent
+v0.2,pair,NCU01830;NCU07483,,,,,gene absent
+v0.2,pair,NCU00629;NCU07483,,,,,gene absent
+v0.2,pair,NCU05537;NCU07483,,,,,gene absent
+v0.2,pair,NCU03922;NCU09111,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,pair,NCU05499;NCU09111,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,pair,NCU01830;NCU09111,1.0,0.0,0.0,-0.0,xylose-only
+v0.2,D1,NCU00629;NCU09111,0.966,0.0,0.959,0.968,sugar-null
+v0.2,pair,NCU05537;NCU09111,1.0,-0.0,-0.0,0.0,xylose-only
+v0.2,pair,G2T-7;NCU03922,,,,,gene absent
+v0.2,pair,G2T-7;NCU05499,,,,,gene absent
+v0.2,pair,G2T-7;NCU01830,,,,,gene absent
+v0.2,pair,G2T-7;NCU00629,,,,,gene absent
+v0.2,pair,G2T-7;NCU05537,,,,,gene absent
+v0.2,pair,G2T-8;NCU03922,,,,,gene absent
+v0.2,pair,G2T-8;NCU05499,,,,,gene absent
+v0.2,pair,G2T-8;NCU01830,,,,,gene absent
+v0.2,pair,G2T-8;NCU00629,,,,,gene absent
+v0.2,pair,G2T-8;NCU05537,,,,,gene absent
+v0.2,quad,NCU00446;NCU00580;NCU01378;NCU09111,-0.0,0.0,-0.0,0.0,none
+v0.2,D2prime,NCU07807;NCU04401;NCU09111,0.966,0.0,0.0,-0.0,xylose-only

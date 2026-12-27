@@ -1,0 +1,6 @@
+core: WT 0.3047 | essential 129 | TP 68 FP 32 FN 160 TN 459 | sens 0.298 spec 0.935
+no_biomass_FADH2: WT 0.3067 | essential 129 | TP 68 FP 32 FN 160 TN 459 | sens 0.298 spec 0.935
+calls changed by removing biomass FADH2: 0
+Empty DataFrame
+Columns: [core, noFADH2, ko_gene_status]
+Index: []
