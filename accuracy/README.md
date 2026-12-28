@@ -14,4 +14,5 @@ reproduce exactly with `merge/ncrassa_merged_v0.1_core.xml`, not with the `v0.2_
 scoring against the shipped v0.2_core gives sensitivity 0.425 and specificity 0.905 (n = 720), because v0.2 adds
 cofactor demands to the biomass reaction. The 0.30 in the first bullet above is therefore a v0.1_core figure.
 Scoring the original iJDZ836 gives sensitivity 0.294 and specificity 0.934 (n = 729, 5% growth cut-off), which
-are the figures quoted in the paper.
+are the figures quoted in the paper. Regenerate them with `python accuracy/ess_ijdz836.py` (reads `iJDZ836.xml` and
+the Ahn et al. gene-master table listed in `DATA.md`; writes `accuracy/essentiality_ijdz836.csv`).
