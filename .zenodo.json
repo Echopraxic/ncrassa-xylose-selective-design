@@ -3,7 +3,17 @@
   "upload_type": "software",
   "description": "<p>Code, processed results and curated model variants for a computational strain-design study of xylose-selective <i>Neurospora crassa</i>, using the genome-scale model iJDZ836 (Dreyfuss et al., 2013). Code is under the PolyForm Noncommercial License 1.0.0, data and results under CC BY-NC 4.0, and the SBML model files keep their CC0 1.0 notice. See LICENSING.md in the archive.</p>",
   "creators": [
-    {"name": "Mckenna, Michael", "orcid": "0009-0005-2373-4263"}
+    {
+      "name": "Mckenna, Michael",
+      "orcid": "0009-0005-2373-4263"
+    }
   ],
-  "keywords": ["Neurospora crassa", "genome-scale metabolic model", "strain design", "carbon catabolite repression", "flux balance analysis"]
+  "keywords": [
+    "Neurospora crassa",
+    "genome-scale metabolic model",
+    "strain design",
+    "carbon catabolite repression",
+    "flux balance analysis"
+  ],
+  "license": "polyform-noncommercial-1.0.0"
 }

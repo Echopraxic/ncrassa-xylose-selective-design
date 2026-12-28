@@ -7,6 +7,9 @@ authors:
     given-names: "Michael"
     orcid: "https://orcid.org/0009-0005-2373-4263"
 license: PolyForm-Noncommercial-1.0.0
+doi: 10.5281/zenodo.25704696
+version: v1.0.0
+date-released: 2026-12-27
 repository-code: "https://github.com/Echopraxic/ncrassa-xylose-selective-design"
 keywords:
   - Neurospora crassa
