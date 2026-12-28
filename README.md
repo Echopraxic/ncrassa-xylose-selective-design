@@ -9,8 +9,9 @@ grow on xylose but not on other sugars, how robust those designs are to model er
 what carbon catabolite repression (CCR) does to them.
 
 **Status:** companion repository for a manuscript in preparation. Nothing here has been peer reviewed.
-**Archive:** v1.0.0 is deposited on Zenodo, DOI [10.5281/zenodo.25704696](https://doi.org/10.5281/zenodo.25704696)
-(this DOI always names v1.0.0; [10.5281/zenodo.25704695](https://doi.org/10.5281/zenodo.25704695) resolves to the latest version).
+**Archive:** every release is deposited on Zenodo. The concept DOI
+[10.5281/zenodo.25704695](https://doi.org/10.5281/zenodo.25704695) always resolves to the latest version; each version
+also has its own DOI, shown on its Zenodo record. The manuscript cites v1.0.1.
 See [CITATION.cff](CITATION.cff) for how to cite.
 
 **Licences (see [LICENSING.md](LICENSING.md)):** code is under the PolyForm Noncommercial License 1.0.0, data and
