@@ -27,9 +27,6 @@ redistribution are permitted; commercial use is not.
   witnesses outside the reported designs).
 - Dynamic FBA shows CCR, not metabolism, limits both designs. Measured repression strength α is 0.757 to 1.0
   (median 0.9715) from Wu et al. (2020) expression data.
-- An earlier public preprint (Mckenna, 2026) reported hub genes that were artifacts of GPR degeneracy,
-  substring-defined media and silent software errors. That preprint is superseded and its conclusions are
-  withdrawn (notice at https://ssrn.com/abstract=7170616). Its code is not distributed here.
 
 ## Layout
 
